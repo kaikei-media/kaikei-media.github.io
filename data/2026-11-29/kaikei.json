@@ -5,7 +5,7 @@
  "attribution": "解経 / Kaikei — https://kaikei-media.github.io/",
  "snapshot": "2026-11-29",
  "temporal_coverage": "2024-06-01/2026-11-28",
- "count": 454,
+ "count": 455,
  "columns": [
   "item_id",
   "trend",
@@ -8651,6 +8651,25 @@
    "note_ja": "一次資料なし（見出しの集計。英国政府・米空軍・BOEの発表は開いていない）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t2-q17/"
+  },
+  {
+   "item_id": "T1-Q5",
+   "trend": "T1",
+   "kind": "quantity",
+   "cadence": "weekly",
+   "unit": "USD tn",
+   "name_ja": "FRBの保有残高 — 買っているか減らしているか",
+   "name_en": "Fed balance sheet holdings — buying or shrinking?",
+   "date": "2026-11-25",
+   "recorded_at": "2026-11-29T10:59:00+09:00",
+   "value_ja": "FRBの米国債保有 約4兆5,930億ドル(表の最新列)。前週比+約59億ドル、前年比+約4,018億ドル。証券保有の合計は約6兆4,649億ドル(前週比−約80億ドル、前年比+約2,177億ドル)",
+   "value_en": "Fed Treasury holdings about $4.593tn; +$5.9bn WoW, about +$402bn YoY. Total securities held outright about $6.465tn (-$8.0bn WoW, +$218bn YoY).",
+   "direction": "up",
+   "source_url": "https://www.federalreserve.gov/releases/h41/current/",
+   "source_label": "Federal Reserve H.4.1 (release Nov 27, 2026)（一次・検索結果の引用経由）",
+   "note_ja": "感謝祭のため公表は11/27（金）。WebFetchが許可されず検索結果の引用から取得。週平均か水曜残高かの列の区別は未確認。国債は増え、住宅ローン担保証券などで合計は減少。",
+   "note_en": "Release moved to Fri Nov 27 (holiday). Via search-result quote; week-average vs Wednesday column not confirmed.",
+   "page_url": "https://kaikei-media.github.io/o/t1-q5/"
   }
  ]
 }
