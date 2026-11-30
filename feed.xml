@@ -4,9 +4,16 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2026-11-29T10:59:00+09:00</updated>
+<updated>2026-12-01T05:29:24+09:00</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>米国の軍事行動と強制外交（作戦の件数、国債保有・決済通貨・関税を安全保障と結びつけた公式要求） — 2026-11-19</title>
+<link href="https://kaikei-media.github.io/o/t2-q9/"/>
+<id>https://kaikei-media.github.io/o/t2-q9/#2026-11-19@2026-12-01</id>
+<updated>2026-12-01T05:29:24+09:00</updated>
+<summary>米軍のイラン港封鎖の拡大と、船への攻撃の件数: 10月34件（戦争開始以来の最多）、11月は19日までに16件（イラン側・米側の双方を含む）。11/7に米中央軍が兵器の補給路を断つ部隊を新設</summary>
+</entry>
 <entry>
 <title>FRBの保有残高 — 買っているか減らしているか — 2026-11-25</title>
 <link href="https://kaikei-media.github.io/o/t1-q5/"/>
@@ -419,12 +426,5 @@
 <id>https://kaikei-media.github.io/o/t1-q10/#2026-11-10@2026-11-15</id>
 <updated>2026-11-15T11:18:23+00:00</updated>
 <summary>日本の30年債（第92回・11/10）: 応札倍率約3.36倍（前回3.88倍・12か月平均3.6倍を下回る）、最高3.871%・平均3.847%、テール0.024%（一次・財務省）。英国の2056年償還（11/10）: 10億ポンド・応札倍率3.75倍・平均5.540%・テール0.3bp（一次・債務管理庁）。 米財務省は11/4の発行計画で長い国債の額を据え置いた（11月の新発の10年420億・30年250億ドル、12〜1月は同じ銘柄の追加発行で10年390億・30年220億ドル＝追加発行がいつもより小さいのは例年の形で、減額ではない）・買い戻しの上限は流動性目的で最大700億ドル（一次）。日銀・財務省・英中銀の期間内の量の措置は見つからなかった。フランスの長い国債の入札は期間内に無かった</summary>
-</entry>
-<entry>
-<title>米国債入札の応札倍率と間接落札比率 — 海外中銀がまだ引き受けているか — 2026-11-10</title>
-<link href="https://kaikei-media.github.io/o/t1-q2/"/>
-<id>https://kaikei-media.github.io/o/t1-q2/#2026-11-10@2026-11-15</id>
-<updated>2026-11-15T11:18:23+00:00</updated>
-<summary>11/10の10年債420億ドル: 落札利回り5.020%・応札倍率2.46倍・間接入札61.2%・直接29.0%・ディーラー9.8%。 10/7（2.77倍・間接80.3%）より需要は弱い。入札前の取引水準との差は見つからなかった。11/12の30年債250億ドルの結果は確かめられなかった（5.441%という予告の記載だけ）</summary>
 </entry>
 </feed>

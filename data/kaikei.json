@@ -5,7 +5,7 @@
  "attribution": "解経 / Kaikei — https://kaikei-media.github.io/",
  "snapshot": "latest",
  "temporal_coverage": "2024-06-01/2026-11-28",
- "count": 455,
+ "count": 456,
  "columns": [
   "item_id",
   "trend",
@@ -8670,6 +8670,25 @@
    "note_ja": "感謝祭のため公表は11/27（金）。WebFetchが許可されず検索結果の引用から取得。週平均か水曜残高かの列の区別は未確認。国債は増え、住宅ローン担保証券などで合計は減少。",
    "note_en": "Release moved to Fri Nov 27 (holiday). Via search-result quote; week-average vs Wednesday column not confirmed.",
    "page_url": "https://kaikei-media.github.io/o/t1-q5/"
+  },
+  {
+   "item_id": "T2-Q9",
+   "trend": "T2",
+   "kind": "quantity",
+   "cadence": "event_driven",
+   "unit": "count",
+   "name_ja": "米国の軍事行動と強制外交（作戦の件数、国債保有・決済通貨・関税を安全保障と結びつけた公式要求）",
+   "name_en": "US military operations and coercive statecraft (operations count; official demands linking Treasury holdings, settlement currency or tariffs to security)",
+   "date": "2026-11-19",
+   "recorded_at": "2026-12-01T05:29:24+09:00",
+   "value_ja": "米軍のイラン港封鎖の拡大と、船への攻撃の件数: 10月34件（戦争開始以来の最多）、11月は19日までに16件（イラン側・米側の双方を含む）。11/7に米中央軍が兵器の補給路を断つ部隊を新設",
+   "value_en": "US blockade of Iranian ports expanded; attacks on shipping (by Iran and the US) 34 in October (highest since the war began), 16 so far in November as of 19 Nov. CENTCOM set up Task Force Iron Gate on 7 Nov.",
+   "direction": "up",
+   "source_url": "https://news.usni.org/?p=126726",
+   "source_label": "USNI News（二次）",
+   "note_ja": "一次資料なし・米国防総省の発表は読めなかった（検索の要約経由）。国債保有・決済通貨・関税を結びつけた公式要求は今回も確認できず。",
+   "note_en": "Secondary; DoD releases not read. No official demand linking Treasury holdings/settlement currency/tariffs found.",
+   "page_url": "https://kaikei-media.github.io/o/t2-q9/"
   }
  ]
 }
