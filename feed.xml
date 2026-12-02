@@ -4,16 +4,9 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2026-12-03T07:09:30+09:00</updated>
+<updated>2026-12-02T23:56:18+09:00</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
-<entry>
-<title>MMF残高とリバースレポ残高 — 短期に逃げているか — 2026-12-02</title>
-<link href="https://kaikei-media.github.io/o/t1-f1/"/>
-<id>https://kaikei-media.github.io/o/t1-f1/#2026-12-02@2026-12-03</id>
-<updated>2026-12-03T07:09:30+09:00</updated>
-<summary>翌日物リバースレポ(ON RRP)は2026-12-02時点で約0.88億ドル（11/30 0.24億・12/1 0.57億ドル）＝枯渇の水準のまま。MMF残高は新しい週次値を取れず未更新（直近の記録は9/23時点7.94兆ドル）</summary>
-</entry>
 <entry>
 <title>米国の長期金利の内訳（実質利回り・市場の期待インフレ・期間の上乗せ）と、株の急落日に国債が買われたか — 2026-11-30</title>
 <link href="https://kaikei-media.github.io/o/t1-f10/"/>
@@ -426,5 +419,12 @@
 <id>https://kaikei-media.github.io/o/t2-q6/#2026-11-18@2026-11-18</id>
 <updated>2026-11-18T16:40:00+09:00</updated>
 <summary>新しい値なし。11月の週ごとのホルムズの原油・LNGの通過量（Kpler・Vortexa）は検索で見つからなかった（出てくるのは9/25のReuters＝9/20の週3,370万バレル、10/30のCNBC＝10月最後の週の日量730万バレルまで）。Kplerの公開ブログ「Hormuz: Normalisation no longer needs to wait for a deal」は湾全体の原油の輸出が戦争前並み（日量1,850万バレル）と書くが、日付と期間が書かれていない</summary>
+</entry>
+<entry>
+<title>各国の国防調達契約額（予算ではなく受注ベース） — 2026-11-17</title>
+<link href="https://kaikei-media.github.io/o/t2-f1/"/>
+<id>https://kaikei-media.github.io/o/t2-f1/#2026-11-17@2026-11-17</id>
+<updated>2026-11-17T07:03:51.399993+00:00</updated>
+<summary>10/1のSM-6（最大244億ドル）より新しい米国の大口の国防調達の契約は、検索1回では見つからなかった（見つかったのは7/29のPatriot最大586億ドル〔Lockheed Martin・7年の枠〕、9/25のAMRAAM、10/1のSM-6＝既出）。日本の防衛装備庁の11月の大口契約も見つからなかった</summary>
 </entry>
 </feed>
