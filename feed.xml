@@ -4,9 +4,51 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2026-12-01T05:29:24+09:00</updated>
+<updated>2026-12-02T23:56:18+09:00</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>米国の長期金利の内訳（実質利回り・市場の期待インフレ・期間の上乗せ）と、株の急落日に国債が買われたか — 2026-11-30</title>
+<link href="https://kaikei-media.github.io/o/t1-f10/"/>
+<id>https://kaikei-media.github.io/o/t1-f10/#2026-11-30@2026-12-02</id>
+<updated>2026-12-02T23:56:18+09:00</updated>
+<summary>名目10年 4.93%／実質10年 2.78%／市場の期待インフレ 2.15%（11/30）。11/24（4.91%／2.79%／2.12%）から名目はわずかに上がり、実質は横ばい</summary>
+</entry>
+<entry>
+<title>米国債の実質利回り — 金融抑圧が効いているかどうかの判定（実質マイナスでなければ、目減りは起きていない） — 2026-11-30</title>
+<link href="https://kaikei-media.github.io/o/t1-f7/"/>
+<id>https://kaikei-media.github.io/o/t1-f7/#2026-11-30@2026-12-02</id>
+<updated>2026-12-02T23:56:18+09:00</updated>
+<summary>10年の実質利回り +2.78%（11/24は+2.79%）。期待インフレは2.15%（11/30）。強くプラスのまま。 金融抑圧の条件（実質マイナス）を満たしていない。</summary>
+</entry>
+<entry>
+<title>主要国の長期金利の水準（誰がいくらで貸したか。株価は使わないが金利は使う） — 2026-11-30</title>
+<link href="https://kaikei-media.github.io/o/t1-q7/"/>
+<id>https://kaikei-media.github.io/o/t1-q7/#2026-11-30@2026-12-02</id>
+<updated>2026-12-02T23:56:18+09:00</updated>
+<summary>米10年 4.93%（11/30）、米2年 4.74%、米30年 5.31%。11/24は10年4.91%・2年4.63%・30年5.30%。2年が+0.11ポイント上がり、10年と2年の差は縮んだ</summary>
+</entry>
+<entry>
+<title>米ハイイールド社債のCCC格以下とBB格のスプレッド差 — 最下層だけが切り離されているか — 2026-11-30</title>
+<link href="https://kaikei-media.github.io/o/t3-q14/"/>
+<id>https://kaikei-media.github.io/o/t3-q14/#2026-11-30@2026-12-02</id>
+<updated>2026-12-02T23:56:18+09:00</updated>
+<summary>CCC以下 13.71%（11/30）、BB 2.13%。差は11.58ポイント（11/24の11.80から縮小）。ハイイールド全体3.60%、投資適格全体0.96%。CCCは11/26の14.17%から−0.46ポイント</summary>
+</entry>
+<entry>
+<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-01</title>
+<link href="https://kaikei-media.github.io/o/t2-q16/"/>
+<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-01@2026-12-02</id>
+<updated>2026-12-02</updated>
+<summary>12/01に見出しに出た日本の漏洩（見出し・二次）: SBCメディカルグループ（美容医療）に不正アクセス・顧客約162万人の個人情報が不正取得／通販サイトで79万人・8年以上前のカード情報36万件も（日経クロステック・社名は見出しに無し）／肥後銀行の顧客情報28万件（外部サービスへの不正アクセス・ニッキン）／金融スクールGFSに攻撃・約11万人の恐れ（第二報）／大阪観光局の運営サイトで3万人（日経）／小林製薬の委託先で削除されなかった顧客情報が漏洩（NHK）／大丸松坂屋の通販のアドレス帳88万件（11/30の値の続報）／楽天証券は漏洩の後に顧客が億円単位で他社へ移り新事業を延期（日経12/02）。制度: こども家庭庁の「日本版DBS」（性犯罪歴の確認の仕組み）に欠陥が見つかりシステムを作り直し・運用は2028年4月へ（読売・日経）／マイナアプリに欠陥・デジタル庁が修正（共同 11/30）／</summary>
+</entry>
+<entry>
+<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-01</title>
+<link href="https://kaikei-media.github.io/o/t2-q17/"/>
+<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-01@2026-12-02</id>
+<updated>2026-12-02</updated>
+<summary>12/01〜02の見出し（二次）: 韓国のNH投資証券に不正アクセス・顧客と従業員5,102人（Chosunbiz）／新韓銀行ベトナムの攻撃の続報／カナダ政府がAIを使ったとみられる攻撃で外務省の12.5万件のファイルが侵害されたと首相が説明（Al Jazeera・BBC）／英国の首相が年金の役所（DWP）への攻撃にAIの道具が使われたと説明（Reuters・NBC）／米CISAが連邦の機関がAIの道具（自律の攻撃の枠組み）で狙われていると警告（BleepingComputer・The Register）／ポルトガル・豪州の団体がAIの攻撃の増加を警告／実際に悪用された欠陥: Mitel MiCollab（CVSS 10.0）・TYPO3・Rejetto HFS（CISAの悪用済みの一覧へ）・EDK IIのPXEの欠陥の修正がHPE・Supermicro・Red Hatから・Movable</summary>
+</entry>
 <entry>
 <title>米国の軍事行動と強制外交（作戦の件数、国債保有・決済通貨・関税を安全保障と結びつけた公式要求） — 2026-11-19</title>
 <link href="https://kaikei-media.github.io/o/t2-q9/"/>
@@ -384,47 +426,5 @@
 <id>https://kaikei-media.github.io/o/t2-q12/#2026-11-17@2026-11-17</id>
 <updated>2026-11-17T07:03:51.399993+00:00</updated>
 <summary>資源エネルギー庁「石油備蓄の状況（推計値の速報）」の新しい版は読めなかった（10/25時点の合計200日分が最新の記録）</summary>
-</entry>
-<entry>
-<title>ロシア産原油の海上輸出量と影の船団の隻数・拿捕件数、黒海の輸送量 — 2026-10-31</title>
-<link href="https://kaikei-media.github.io/o/t2-q8/"/>
-<id>https://kaikei-media.github.io/o/t2-q8/#2026-10-31@2026-11-17</id>
-<updated>2026-11-17T07:03:51.399993+00:00</updated>
-<summary>10月（CREA 11/12公表）: ロシアの原油輸出量は前月比+6%（9月の−11%から戻した）、原油の輸出収入は1日4.49億ユーロ（+19%）・船の原油は1日3.52億ユーロ（+23%）。船で運ぶ原油の69%を制裁を受けた影の船団が運び（制裁を受けていない影の船団2%・G7などの船29%）、9月の67%から上がった。影の船団が運んだ原油と石油製品は計580万トン。 化石燃料の輸出全体の量は「ほぼ横ばい」。原油の絶対量は記事に無い。11/17にEUが影の船団の手助けをした者とWildberriesのCEOを制裁（DW 11/17・二次）、ウクライナが最大規模の無人機でロシアの製油所と橋を攻撃（Reuters 11/17・二次）</summary>
-</entry>
-<entry>
-<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-11-16</title>
-<link href="https://kaikei-media.github.io/o/t2-q16/"/>
-<id>https://kaikei-media.github.io/o/t2-q16/#2026-11-16@2026-11-17</id>
-<updated>2026-11-17T06:56:40.241897+00:00</updated>
-<summary>11/16〜17に見出しに出た日本の漏洩（見出しの集計・二次）。100万件超の新しい公表: アイリスオーヤマの通販「アイリスプラザ」約770万人の可能性／日清食品 LINE公式アカウントの友だちのID等 137万4,157件（一部は住所・電話番号も）／One&#x27;sCloset（ワンズクローゼット）約129万人（EC連携のAPIの鍵の漏えいも）／愛知県の外食大手で1,078万件（静岡ライフの集計記事・社名は見出しに無く未確認）。 ほか: paiza（エンジニア転職）最大90万件のおそれ（退職者などがアクセスできる状態が約13年）／四国電力「よんでんコンシェルジュ」全会員 約60万件（委託先＝プレイドのKARTEへの不正アクセス・阪急阪神ホテルズ最大33万件も。プレイド自身はメールアドレス7.9万件）／バンダイナムコ系 41万件／キリンビール 5.9万件（委託先）／理化学研究所のスーパーコンピュ</summary>
-</entry>
-<entry>
-<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-11-16</title>
-<link href="https://kaikei-media.github.io/o/t2-q17/"/>
-<id>https://kaikei-media.github.io/o/t2-q17/#2026-11-16@2026-11-17</id>
-<updated>2026-11-17T06:56:40.241897+00:00</updated>
-<summary>11/16〜17に見出しに出た世界のサイバー（二次）。 ①米FBIが、AIの攻撃の道具「ARTEX」が世界の攻撃に使われていると警告（BleepingComputer 11/16）。②VicOne（トレンドマイクロ系の車のセキュリティの会社）がロボットのソフトの未修正の欠陥28件をAIで発見、Google・NVIDIA・Metaの開発の道具に及ぶ（IEEE Spectrum 11/16）。③Anthropicが、見つけた重大な欠陥の開示までの猶予を90日から30日に縮める（オープンソースを使う会社の猶予は3分の1・ビジネス＋IT 11/17）。④香港ディズニーで不正アクセス・電子チケットが盗まれた疑い（NHK 11/16）。⑤米国の大手銀行で広い範囲のオンラインの障害、JPMorgan Chaseの技術的な問題が発端（AP・CBS 11/17。攻撃とする報道は見出しに無い）。⑥FRBがAI</summary>
-</entry>
-<entry>
-<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-11-15</title>
-<link href="https://kaikei-media.github.io/o/t2-q16/"/>
-<id>https://kaikei-media.github.io/o/t2-q16/#2026-11-15@2026-11-16</id>
-<updated>2026-11-16T06:58:48.494585+00:00</updated>
-<summary>EC事業者向けの受注管理システム「GoQSystem」がサイバー攻撃を受け、約437万人の個人情報が漏れた恐れ（委託先のシステム経由の形・件数は確定前）</summary>
-</entry>
-<entry>
-<title>米国債 年限別発行額（四半期定例発行計画）— 短期化しているか — 2026-11-04</title>
-<link href="https://kaikei-media.github.io/o/t1-q1/"/>
-<id>https://kaikei-media.github.io/o/t1-q1/#2026-11-04@2026-11-16</id>
-<updated>2026-11-16T06:58:03.719168+00:00</updated>
-<summary>11〜1月期: 四半期の定例発行は計1,250億ドル（3年580億・10年420億・30年250億ドル）で、満期の約970億ドルを借り換え約280億ドルの新しいお金を集める。利付債と変動利付債の入札規模は「今後数四半期」据え置き。短期の国債は12月に短い年限を減らし、1月に全年限で増やす（短期の割合の目標の数字は示さず）</summary>
-</entry>
-<entry>
-<title>ホルムズ・スエズ・パナマの通航隻数とトン数 — 2026-11-10</title>
-<link href="https://kaikei-media.github.io/o/t2-q1/"/>
-<id>https://kaikei-media.github.io/o/t2-q1/#2026-11-10@2026-11-16</id>
-<updated>2026-11-16T04:02:34+09:00</updated>
-<summary>ホルムズの通航 直近1週で出る170隻・入る155隻（計325隻・UKMTO＝英国海事貿易作戦センターの週報。Gulf Newsが報道）。見出しは「平常を下回るが止まってはいない」</summary>
 </entry>
 </feed>
