@@ -4,9 +4,37 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2026-12-04T19:37:42+09:00</updated>
+<updated>2026-12-06T11:16:35+09:00</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>ホルムズ・スエズ・パナマの通航隻数とトン数 — 2026-12-03</title>
+<link href="https://kaikei-media.github.io/o/t2-q1/"/>
+<id>https://kaikei-media.github.io/o/t2-q1/#2026-12-03@2026-12-06</id>
+<updated>2026-12-06T11:16:35+09:00</updated>
+<summary>Lloyd&#x27;s List Intelligenceの12/3版の本文は読めなかった。検索結果の要約では、西行の通航52（比較期間50）、タンカーとガス運搬船75（同69）。合計と対象期間は未確認。IMF PortWatchは11/29に3回（危機前の基準は1日85）とする二次の報告もあるが、原本は開いていない</summary>
+</entry>
+<entry>
+<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-04</title>
+<link href="https://kaikei-media.github.io/o/t2-q16/"/>
+<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-04@2026-12-05</id>
+<updated>2026-12-05</updated>
+<summary>12/04〜05に見出しに出た日本の漏洩（見出し・二次）: TSUTAYA DISCAS 最大74万件／LINEヤフーで最長7年の流出／富国生命 50万人に影響の可能性／ダイソー 26万件あまり（NHK）／MS&amp;AD 顧客の管理番号6万件（委託先への不正アクセス・日経）／熊本県のふるさと納税 3.8万人／オートバックス「オートスタイル」会員3.8万件／北國銀行 延べ10,368名（来店予約・口座番号を含む・12/03の値の続報）／東京都の子育て応援事業で不正アクセス・電子ギフト約8,734万円の被害（NHK）／楽天証券が情報漏えいで顧客の補償を検討（47NEWS）／日台の連絡事務所の5万件。マクニカの集計で2026年の漏えいの可能性は延べ5億8,000万件超。委託先・外部サービス経由が続く</summary>
+</entry>
+<entry>
+<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-04</title>
+<link href="https://kaikei-media.github.io/o/t2-q17/"/>
+<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-04@2026-12-05</id>
+<updated>2026-12-05</updated>
+<summary>12/04〜05の見出し（二次）: DoorDash（米の料理配達）がAIを使った攻撃による情報流出を開示（BleepingComputer）／豪Woolworths（スーパー大手）の顧客1,400万人の情報に不正アクセス／韓国産業銀行に不正アクセス（退職年金の情報）／CIA・FBIへのサイバー攻撃に中国系の集団が関与かと米紙（NHK）／NATOが欧州への大規模な協調サイバー攻撃を想定した演習（FT）／英閣僚が金融機関への攻撃に備え予備の銀行口座を国民に推奨（BBC）／銀行が保安の刷新に数十億ドルの費用を覚悟（FT）・当局が銀行業界にサイバーと暗号解読への連携を要求（Reuters）／Cloudflareが耐量子暗号への完全移行を2027年に前倒し（ITmedia）／暗号を破るAIへの懸念でビットコインが5万ドルへ下落（Reuters）／Paramountが従業員の情報流出で集団訴訟／Ac</summary>
+</entry>
+<entry>
+<title>Oracleの5年CDS（倒産に備える保険料）— 同じ格付けの社債全体と比べて、Oracleだけが離れているか — 2026-12-04</title>
+<link href="https://kaikei-media.github.io/o/t3-q19/"/>
+<id>https://kaikei-media.github.io/o/t3-q19/#2026-12-04@2026-12-05</id>
+<updated>2026-12-05</updated>
+<summary>Oracleの5年CDS 384.87bp（12/04・過去最高）。 前日比+21.27bp、前回の記録371bp（11/30）から+14bp。同日の株は−9.5%、ドル建て社債の利回りも過去最高</summary>
+</entry>
 <entry>
 <title>米国の長期金利の内訳（実質利回り・市場の期待インフレ・期間の上乗せ）と、株の急落日に国債が買われたか — 2026-12-02</title>
 <link href="https://kaikei-media.github.io/o/t1-f10/"/>
@@ -398,33 +426,5 @@
 <id>https://kaikei-media.github.io/o/t2-q17/#2026-11-22@2026-11-23</id>
 <updated>2026-11-23</updated>
 <summary>11/22の見出し（二次）: 米国の連邦政府機関・航空会社・大手銀行の障害が続く中、FBIの犯罪情報網に侵入されたとの報道（毎日経済＝韓国紙・米国の元の報道は未確認）／Euronews「欧州の1か月のサイバー攻撃（冷凍庫の温度・GPSの妨害・偽の爆破予告）」の集計／監督当局が量子計算を使う攻撃者が金融の仕組みを破りうると警告（Futurism・当局名は見出しで未確認）</summary>
-</entry>
-<entry>
-<title>主要国の長い国債の入札の弱さと、当局の量の支え（日英仏と米国。誰が引き受けなかったか・当局が何を止めたか） — 2026-11-19</title>
-<link href="https://kaikei-media.github.io/o/t1-q10/"/>
-<id>https://kaikei-media.github.io/o/t1-q10/#2026-11-19@2026-11-22</id>
-<updated>2026-11-22</updated>
-<summary>米国の10年物価連動債（11/19・既発の追加）: 実質利回り2.903%（入札で2002年7月以来の高さ）・応札倍率2.43倍・予想2.90%とほぼ一致。米20年債（11/18・160億ドル）: 5.459%・テール0.0bp・応札倍率2.63倍（平均どおり）・間接60.2%（平均63.7%を下回る）。日本の20年債（第198回・11/18）: 応札倍率約3.64倍・平均3.756%・最高3.782%（一次・財務省）。英国2041年債（11/17）: 32.5億ポンド・3.28倍・5.591%（一次・債務管理庁）。 期間内の当局の新しい量の措置は見つからなかった</summary>
-</entry>
-<entry>
-<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-11-20</title>
-<link href="https://kaikei-media.github.io/o/t2-q16/"/>
-<id>https://kaikei-media.github.io/o/t2-q16/#2026-11-20@2026-11-22</id>
-<updated>2026-11-22</updated>
-<summary>11/20〜21に見出しに出た日本の大口の漏洩（見出し・二次）: 三井住友銀行の委託先（スマホアプリのサービス）で生年月日など最大1,400万件（日経・ロイター訂正版）／ZOZO 1,518万人分（委託先・日経）／ピーチ 899万件超（メール配信の委託先ユミルリンクへの不正アクセス・日経）／キヤノンMJ 366万件のおそれ（委託先・日経）／イエローハット 180万人分（山陽新聞）／宿泊予約の「手間いらず」最大100万人（日経）／Payどん（鹿児島の決済アプリ・インフキュリオン）25万件・全サービス停止（委託先に再び）／ポケットチェンジ（外貨交換）最大約11万件・パスポート番号とカード番号の全桁／北海道3市町の住基データ約7.7万件／楽天証券は最大約1,125万口座（約447万口座は年収・金融資産を含む・会社の発表11/17）で集団訴訟の準備サイトに2万人、片山担当相が顧客保護を要求。 委託</summary>
-</entry>
-<entry>
-<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-11-21</title>
-<link href="https://kaikei-media.github.io/o/t2-q17/"/>
-<id>https://kaikei-media.github.io/o/t2-q17/#2026-11-21@2026-11-22</id>
-<updated>2026-11-22</updated>
-<summary>攻撃者のAI利用を書いた報告: ①Palo Alto NetworksのUnit 42（11/12・一次）＝誰でも使えるAIの侵入テストの枠組み「Cairn」を、中国系と見られる集団が8〜9月に19以上の組織に使い10組織で侵入（半導体・防衛など・既知の欠陥だけ） ②Amazon（11/13・AWSのブログ・一次）＝中国系と見られる集団がAIの枠組み「ARTEX」とAIのAPIの鍵を使い、暗号資産の取引所2社で偽の動画で本人確認を突破 ③11/21の見出し（BleepingComputer等・二次）＝Amazonによると中国系の攻撃者がCairnのAIエージェントで大学のサーバーの医用画像ソフトMONAI Labelのゼロデイを見つけ乗っ取った（①②の一次と中身が食い違う＝別の報告か混同か未確認）。 国家が関わる攻撃: Googleの脅威の情報部門（11/19・一次）＝中国系ARMORY </summary>
-</entry>
-<entry>
-<title>Oracleの5年CDS（倒産に備える保険料）— 同じ格付けの社債全体と比べて、Oracleだけが離れているか — 2026-11-20</title>
-<link href="https://kaikei-media.github.io/o/t3-q19/"/>
-<id>https://kaikei-media.github.io/o/t3-q19/#2026-11-20@2026-11-22</id>
-<updated>2026-11-22</updated>
-<summary>Oracleの5年CDS 最大327.9bp（11/20・10/20以来の高さ・10月の山約295bpを上回る）。 11/02は292bp。同じ日のCoreWeaveの5年CDSは最大1,232.6bp（ドイツ銀行のデータで11/19に1,289bp超）</summary>
 </entry>
 </feed>
