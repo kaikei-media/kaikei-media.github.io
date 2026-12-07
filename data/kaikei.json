@@ -5,7 +5,7 @@
  "attribution": "解経 / Kaikei — https://kaikei-media.github.io/",
  "snapshot": "latest",
  "temporal_coverage": "2024-06-01/2026-12-06",
- "count": 500,
+ "count": 501,
  "columns": [
   "item_id",
   "trend",
@@ -9293,8 +9293,8 @@
    "value_en": "SARB governor (Nov 25): AI firms now compete with governments for long-term funding. BoE FSR notes $305B+ hyperscaler AI bonds.",
    "direction": "up",
    "source_url": "https://investinglive.com/",
-   "source_label": "二次（investinglive・Dow Jones）",
-   "note_ja": "一次資料（南アフリカ準備銀行の発言録・イングランド銀行の報告の本文）は開いていない。挙げた当局は主要4当局（ECB・フランス銀行・イングランド銀行・米財務省）の外",
+   "source_label": "二次（investinglive＝南アフリカ準備銀行の総裁の発言）／一次（イングランド銀行の金融安定の報告 2026-11-26 https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026）",
+   "note_ja": "一次資料（南アフリカ準備銀行の発言録・イングランド銀行の報告の本文）は開いていない。挙げた当局は主要4当局（ECB・フランス銀行・イングランド銀行・米財務省）の外。2026-12-07 毎日の片付けがイングランド銀行の報告を一次で確かめた: 「Hyperscaler bond issuance is set to exceed $305 billion in 2026, accounting for around 8% of global investment-grade issuance」「may be contributing to upward pressure on global real interest rates」、国債からの移しは「limited evidence of material reallocation away from sovereign bonds」＝国債の需要とは結びつけていない。南アフリカ準備銀行の発言録は一次資料は読めなかった",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t1-q11/"
   },
@@ -9332,7 +9332,7 @@
    "direction": "flat",
    "source_url": "https://cna.com.tw/news/aipl/202611300019.aspx",
    "source_label": "中央通信社・defconlevel（国防部の発表を伝えた二次）",
-   "note_ja": "国防部の頁（一次）は開いていない。12/3〜6は見つからなかった",
+   "note_ja": "一次資料は読めなかった（台湾国防部の頁 mnd.gov.tw は作業場所から開けない。中央通信社が国防部の日次の数をそのまま伝えたもの。12/3〜6は見つからなかった）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t2-q7/"
   },
@@ -9351,7 +9351,7 @@
    "direction": "up",
    "source_url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
    "source_label": "CFO Dive・Stock Analysis（二次）",
-   "note_ja": "一次資料（Challenger社の報告書）は開いていない",
+   "note_ja": "一次資料は読めなかった（Challenger社の報告 https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/ は取得の許可が得られず。総数75,321・AIを理由に20,992はStock Analysis・CFO Diveで一致）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t3-d11/"
   },
@@ -9427,7 +9427,7 @@
    "direction": "up",
    "source_url": "https://inews24.com/view/2032247",
    "source_label": "韓国 産業通商資源部の発表をinews24・Digital Todayで（二次）／台湾はFocus Taiwan 11/20（二次）",
-   "note_ja": "一次（産業通商資源部・経済部の発表）は開いていない",
+   "note_ja": "一次資料は読めなかった（産業通商部の2026年11月の発表は検索で見つからず、見つかったのは2024・2025年版。2025年11月の半導体輸出172.6億ドル〔一次 motir.go.kr 2025-12-01〕から+264.9%で629.8億ドルとなり報道の値と合う。台湾の経済部の発表も開いていない）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t3-q16/"
   },
@@ -9446,7 +9446,7 @@
    "direction": "up",
    "source_url": "https://news.web.nhk/newsweb/na/nd-20261204de86630",
    "source_label": "NHK・TBS・日経・Impress Watch（二次）",
-   "note_ja": "一次（各社の発表）は開いていない。推測で『AIによる』とは書かない",
+   "note_ja": "一次資料は読めなかった（ベアーズの発表は検索で会社の頁が見つからず、NHKの報道〔会社が発表と書く〕だけ。9万7,000人と日経見出しの18万人の食い違いは未解決）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t2-q16/"
   },
@@ -9484,7 +9484,7 @@
    "direction": "up",
    "source_url": "https://news.google.com/",
    "source_label": "二次（GoogleニュースのRSSの見出し・本文未読）",
-   "note_ja": "一次（台湾の検察の発表）は読めなかった",
+   "note_ja": "一次資料は読めなかった（台湾の検察の発表。2026-12-07 毎日の片付け: 起訴の日付と同じ件かは未確認のまま閉じる）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t2-q5/"
   },
@@ -9506,6 +9506,25 @@
    "note_ja": "一次資料は読めなかった（UKMTOの週報の原本とIMF PortWatch https://portwatch.imf.org/ は開いていない。本文の取得は許可されなかった）。この値は探した記録で、通航の数ではない。同社は年末年始に調査を休み、次の版は年明け",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t2-q1/"
+  },
+  {
+   "item_id": "T2-Q16",
+   "trend": "T2",
+   "kind": "quantity",
+   "cadence": "weekly",
+   "unit": "件",
+   "name_ja": "日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数）",
+   "name_en": "Large data breaches in Japan: count, speed and route (via vendors, days from intrusion to disclosure)",
+   "date": "2026-12-06",
+   "recorded_at": "2026-12-07",
+   "value_ja": "12/06に見出しに出た日本の漏洩（見出し・二次）: 109シネマズ（東急レクリエーション）が不正アクセスで全19劇場を休館へ・個人情報170万件の漏洩の疑い（テレ朝NEWS）／アスクルで昨年のサイバー攻撃の追加の流出の恐れ60万件（山陽新聞）／ベアーズは顧客・従業員を含め18万人超と（Togetterのまとめ＝12/04の値の人数の食い違いの続き）。 休館＝事業が止まった件（侵入から公表までの日数は見出しに無い）",
+   "value_en": "",
+   "direction": "up",
+   "source_url": "https://news.google.com/",
+   "source_label": "二次（GoogleニュースのRSSの見出し・本文未読）",
+   "note_ja": "一次資料なし（見出しの集計。各社の発表は開いていない）。毎日の片付けが点検24節の見出しから記録",
+   "note_en": "",
+   "page_url": "https://kaikei-media.github.io/o/t2-q16/"
   },
   {
    "item_id": "T3-D3",
