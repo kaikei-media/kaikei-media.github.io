@@ -4,9 +4,30 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2026-12-07T11:27:30+09:00</updated>
+<updated>2026-12-08T16:04:13+09:00</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>日本の石油備蓄日数（国家・民間・産油国共同）— 何も起きていないように見えている日数 — 2026-12-08</title>
+<link href="https://kaikei-media.github.io/o/t2-q12/"/>
+<id>https://kaikei-media.github.io/o/t2-q12/#2026-12-08@2026-12-08</id>
+<updated>2026-12-08T16:04:13+09:00</updated>
+<summary>資源エネルギー庁「石油備蓄の状況（推計値の速報）」の新しい版は読めなかった（10/25時点の合計200日分が最新の記録）</summary>
+</entry>
+<entry>
+<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-07</title>
+<link href="https://kaikei-media.github.io/o/t2-q16/"/>
+<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-07@2026-12-08</id>
+<updated>2026-12-08</updated>
+<summary>12/07に見出しに出た日本の漏洩（見出し・二次）: 西武ホールディングスの会員サイト「SEIBU PRINCE CLUB」に不正アクセス・約286万人分（PASMOの番号・ポイント残高・家族の会員番号も。NHK）＝100万人超の1件。 委託先経由: ODKソリューションズの「KIZUNA-X」への不正アクセスでPWM日本証券の最大約4万2,000口座（303口座は年収・資産・取引明細も）／Solvvyのクラウドへの攻撃で八王子学園都市大学「いちょう塾」最大1万4,407件。ほか: キッセイ商事1.7万件・クルーズ約5,150件・レスキュー損保379名・北國銀行は延べ1万2,935人分へ2,567人増え来店予約の再開めど立たず。読売は「カルテ」の情報流出が2億件超の可能性と（委託先に情報が集まる危険）。侵入から公表までの日数は見出しに無い</summary>
+</entry>
+<entry>
+<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-07</title>
+<link href="https://kaikei-media.github.io/o/t2-q17/"/>
+<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-07@2026-12-08</id>
+<updated>2026-12-08</updated>
+<summary>12/07〜08の見出し（二次）: Principal Financial Group（米国の上場の金融・401(k)の大手）がサイバー攻撃で複数日にわたりシステムを止めた（BleepingComputer・CNBC・WHO13）＝上場企業が業務を止めた件（生産・出荷ではなく金融の業務。8-Kの一次は未確認）／米国務省の支払いのシステムが攻撃で止まった（NBCの報道としてCNBC）／DoorDashの流出は住所2億7,300万人超に（TechCrunch・12/04の値の続き）／韓国LFの通販サイトで顧客15万人超（亜州日報）／Exchangeの未修正の欠陥（恒久の修正なし）／NATOの長が、AIが想定より早くNATOの暗号を破りうると警告（FT）・イスラエルが新しい暗号への移行を急ぐよう求めた（12/05の値の続き）</summary>
+</entry>
 <entry>
 <title>米企業のAI利用率（センサス局BTOS・過去2週間にAIを使って製品やサービスを作った企業の割合） — 2026-11-29</title>
 <link href="https://kaikei-media.github.io/o/t3-d3/"/>
@@ -407,26 +428,5 @@
 <id>https://kaikei-media.github.io/o/t3-q19/#2026-11-25@2026-11-27</id>
 <updated>2026-11-27</updated>
 <summary>Oracleの5年CDS 360bp（11/25・過去最高）。 同日の株は−5.13%の103.88ドル（52週安値）</summary>
-</entry>
-<entry>
-<title>米国債の実質利回り — 金融抑圧が効いているかどうかの判定（実質マイナスでなければ、目減りは起きていない） — 2026-11-24</title>
-<link href="https://kaikei-media.github.io/o/t1-f7/"/>
-<id>https://kaikei-media.github.io/o/t1-f7/#2026-11-24@2026-11-26</id>
-<updated>2026-11-26T12:29:47+09:00</updated>
-<summary>10年の実質利回り +2.79%（11/9は+2.66%）。期待インフレは2.12%（11/25）。強くプラスのまま。 金融抑圧の条件（実質マイナス）を満たしていない。</summary>
-</entry>
-<entry>
-<title>外国人の米国債買い越し額 — 2026-09-30</title>
-<link href="https://kaikei-media.github.io/o/t1-f3/"/>
-<id>https://kaikei-media.github.io/o/t1-f3/#2026-09-30@2026-11-26</id>
-<updated>2026-11-26</updated>
-<summary>中長期国債は純購入807億ドル（公的部門276億ドル・民間531億ドルの買い越し。合計は表の公的と民間の和）。短期国庫証券は35億ドルの増加（公的-237億ドル、民間+272億ドル）</summary>
-</entry>
-<entry>
-<title>当局の発表と、独立系の計測との食い違い（数量の食い違い幅） — 2026-11-19</title>
-<link href="https://kaikei-media.github.io/o/t2-q10/"/>
-<id>https://kaikei-media.github.io/o/t2-q10/#2026-11-19@2026-11-26</id>
-<updated>2026-11-26</updated>
-<summary>当局と独立系の数字の対はそろわなかった（食い違い幅は計算できない）。 独立系: Lloyd&#x27;s List Intelligence（海運の調査会社）の11/19版で、10月のイランに関係しない通航は550隻（9月504隻・東行260・西行290・タンカーとガス運搬船442）、イラン関係の追跡できた通航106隻（9月83隻）。週ごとは10/5〜11が123隻・10/12〜18が125隻・10/19〜25が121隻。当局の数字は通航量ではない: 米中央軍は147隻の商船の向きを変えさせ5隻を無力化（時点は記事に無し）、UKMTO（英国の海上交易の窓口）は11/11までに163件の事案</summary>
 </entry>
 </feed>
