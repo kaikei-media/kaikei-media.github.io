@@ -4,9 +4,58 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2026-12-09T07:04:08+09:00</updated>
+<updated>2026-12-10T18:25:45+09:00</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>MMF残高とリバースレポ残高 — 短期に逃げているか — 2026-12-09</title>
+<link href="https://kaikei-media.github.io/o/t1-f1/"/>
+<id>https://kaikei-media.github.io/o/t1-f1/#2026-12-09@2026-12-10</id>
+<updated>2026-12-10T18:25:45+09:00</updated>
+<summary>翌日物リバースレポ(ON RRP)は2026-12-09時点で約2.8億ドル（FRED値0.281・単位10億ドル）。12/4 5.0億、12/7 6.9億、12/8 4.8億ドル＝枯渇の水準のまま。MMF残高は新しい週次値を取れず未更新（直近の記録は9/23時点7.94兆ドル）</summary>
+</entry>
+<entry>
+<title>米国債の実質利回り — 金融抑圧が効いているかどうかの判定（実質マイナスでなければ、目減りは起きていない） — 2026-12-08</title>
+<link href="https://kaikei-media.github.io/o/t1-f7/"/>
+<id>https://kaikei-media.github.io/o/t1-f7/#2026-12-08@2026-12-10</id>
+<updated>2026-12-10T18:25:45+09:00</updated>
+<summary>10年の実質利回り +2.88%（12/2は+2.91%）。期待インフレは2.11%（12/9。12/8は2.13%）。強くプラスのまま。 金融抑圧の条件（実質マイナス）を満たしていない。</summary>
+</entry>
+<entry>
+<title>主要国の長期金利の水準（誰がいくらで貸したか。株価は使わないが金利は使う） — 2026-12-08</title>
+<link href="https://kaikei-media.github.io/o/t1-q7/"/>
+<id>https://kaikei-media.github.io/o/t1-q7/#2026-12-08@2026-12-10</id>
+<updated>2026-12-10T18:25:45+09:00</updated>
+<summary>米10年 5.01%（12/8）、米2年 4.83%、米30年 5.38%。12/2は10年5.07%・2年4.86%・30年5.42%。10年−0.06ポイント、2年−0.03ポイント、30年−0.04ポイント</summary>
+</entry>
+<entry>
+<title>米ハイイールド社債のCCC格以下とBB格のスプレッド差 — 最下層だけが切り離されているか — 2026-12-08</title>
+<link href="https://kaikei-media.github.io/o/t3-q14/"/>
+<id>https://kaikei-media.github.io/o/t3-q14/#2026-12-08@2026-12-10</id>
+<updated>2026-12-10T18:25:45+09:00</updated>
+<summary>CCC以下 13.59%（12/8）、BB 2.14%。差は11.45ポイント（12/2の11.42からほぼ同じ）。CCCは12/2の13.46%から+0.13ポイント</summary>
+</entry>
+<entry>
+<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-09</title>
+<link href="https://kaikei-media.github.io/o/t2-q16/"/>
+<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-09@2026-12-10</id>
+<updated>2026-12-10</updated>
+<summary>12/09に見出しに出た日本の漏洩（見出し・二次）: WOWOWで531万件余の漏洩の可能性（NHK）／モンベルで顧客情報・延べ約439万件（元会員・ふるさと納税の申込者も・CNET Japan）／ハンコヤドットコムで最大約291万件／日本サッカー協会のJFA Passportへの攻撃で約250万件＝100万人超が4件。 ほか: ヤマダ（リフォームの見積もり）最大99万件（日経）／東京電力「くらしサポート」91万件超（読売）＝電力会社の顧客の基盤／カーブスの運営会社が委託先経由で最大32万件／富国生命のマイページの不正アクセスで契約者32万人の漏洩が確定（12/08の値はNHKの約52万人。見出しの数の食い違いは本文未読）。集計: MM総研が国内の情報漏洩を約6億6,600万件（前年通年の約13.4倍）と発表。侵入から公表までの日数は見出しに無い</summary>
+</entry>
+<entry>
+<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-09</title>
+<link href="https://kaikei-media.github.io/o/t2-q17/"/>
+<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-09@2026-12-10</id>
+<updated>2026-12-10</updated>
+<summary>12/09〜10の見出し（二次）: 米国の十数州の失業給付のサイトに大きなサイバー攻撃（Washington Post）＝公的な給付の基盤／Australia Postの漏洩が約500万人（eSecurity Planet）／Microsoftの月例の修正が1,329件・悪用されたゼロデイ2件、うちIISの認証不要の遠隔実行（NemesIIS・CVE-2026-142748）は公表から数時間で悪用の試み（Huntress・watchTowr・Cybersecurity Dive）／AIを使った攻撃がApereo（大学などの単一ログインのソフト）の欠陥で3社に侵入（修正から26日後・VentureBeat・Cybersecurity Dive）／TeamViewerの遠隔実行の連鎖（Bitdefender）・Zoomのゼロデイ／CISAが自律的な攻撃の道具に注意を促す（London Insi</summary>
+</entry>
+<entry>
+<title>データセンターの新規着工と完工MW — 2026-09-30</title>
+<link href="https://kaikei-media.github.io/o/t3-q1/"/>
+<id>https://kaikei-media.github.io/o/t3-q1/#2026-09-30@2026-12-10</id>
+<updated>2026-12-10</updated>
+<summary>米国のデータセンターの新規着工は7〜9月に8.4GW（4〜6月の過去最高11.2GWから減少）。 建設中の容量58GW・稼働中の容量65GW（Cleanviewの集計）。完工のMWは報道に無い。</summary>
+</entry>
 <entry>
 <title>FRBの保有残高 — 買っているか減らしているか — 2026-12-02</title>
 <link href="https://kaikei-media.github.io/o/t1-q5/"/>
@@ -379,54 +428,5 @@
 <id>https://kaikei-media.github.io/o/t3-q19/#2026-11-30@2026-12-01</id>
 <updated>2026-12-01</updated>
 <summary>Oracleの5年CDS 371bp（11/30・過去最高と報道）。 前回の記録360bp（11/25）から+11bp</summary>
-</entry>
-<entry>
-<title>FRBの保有残高 — 買っているか減らしているか — 2026-11-25</title>
-<link href="https://kaikei-media.github.io/o/t1-q5/"/>
-<id>https://kaikei-media.github.io/o/t1-q5/#2026-11-25@2026-11-29</id>
-<updated>2026-11-29T10:59:00+09:00</updated>
-<summary>FRBの米国債保有 約4兆5,930億ドル(表の最新列)。前週比+約59億ドル、前年比+約4,018億ドル。証券保有の合計は約6兆4,649億ドル(前週比−約80億ドル、前年比+約2,177億ドル)</summary>
-</entry>
-<entry>
-<title>ホルムズ・スエズ・パナマの通航隻数とトン数 — 2026-11-28</title>
-<link href="https://kaikei-media.github.io/o/t2-q1/"/>
-<id>https://kaikei-media.github.io/o/t2-q1/#2026-11-28@2026-11-28</id>
-<updated>2026-11-28</updated>
-<summary>ホルムズの通航の11/10より後の週の数字は見つからなかった。Lloyd&#x27;s List Intelligenceの11/19版は10月の月次（イランに関係しない船の通航550回・9月504回・週ごとは10月に121〜125回・1万重量トン超の貨物船）で、11月の週の値は無い。米軍は11/28にもイランの港の封鎖を破ろうとした商船を航行不能にした（PBS・CBS）</summary>
-</entry>
-<entry>
-<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-11-27</title>
-<link href="https://kaikei-media.github.io/o/t2-q16/"/>
-<id>https://kaikei-media.github.io/o/t2-q16/#2026-11-27@2026-11-28</id>
-<updated>2026-11-28</updated>
-<summary>11/27に見出しに出た日本の漏洩（見出し・二次。日産証券は適時開示＝一次の見出し）: 日本経済新聞社の読者情報約540万件（委託先への不正アクセス・NHK・日経）／ニューバランス（日本法人）最大374万件（委託先）／三井ショッピングパーク約312万人（11/26の値の続報）／パソナ約104万件（電通デジタルのTONARIWAへの不正アクセス＝同じ委託先の連鎖）・パーソルキャリア61万件余／ミンカブ最大約17万件／大阪大学5万件／北国銀行の委託先（トチツーカのID）／日産証券グループ（東証8705）が外部委託先システムへの不正アクセスと注文情報の一部の漏えいを適時開示（第一報）・JPX（日本取引所グループ）のCEOが証券各社への不正アクセスに「信頼を損ないかねない」／マネックス証券で運転免許証・マイナンバーカードの画像1,592件／スマホのマイナアプリの脆弱性（窓の杜）</summary>
-</entry>
-<entry>
-<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-11-27</title>
-<link href="https://kaikei-media.github.io/o/t2-q17/"/>
-<id>https://kaikei-media.github.io/o/t2-q17/#2026-11-27@2026-11-28</id>
-<updated>2026-11-28</updated>
-<summary>11/27〜28の見出し（二次）: 英国で給付と年金のサービスが「サイバーの出来事」で数百万人が使えなくなる（BBC）／米空軍の計算基盤にハッカーが侵入（NBC News）／USA Todayの1.66億件のデータを持つとハッカーが主張（Forbes）／Cacti（ネットワーク監視の道具）の未知の欠陥でログインなしにコマンド実行（4HTTP2ROOT）・Budibase 4.0.0が認証なしの欠陥を含む12件を修正・偽のGoogle Sheetsの拡張（Remus）／BOE総裁のBaileyが、AIが暗号化された金融データを破る脅威を警告（FT）・スイスのサイバーの責任者「AIのエージェントは欠陥なしには入れない」</summary>
-</entry>
-<entry>
-<title>MMF残高とリバースレポ残高 — 短期に逃げているか — 2026-11-25</title>
-<link href="https://kaikei-media.github.io/o/t1-f1/"/>
-<id>https://kaikei-media.github.io/o/t1-f1/#2026-11-25@2026-11-27</id>
-<updated>2026-11-27T12:37:09+09:00</updated>
-<summary>翌日物リバースレポ(ON RRP)は2026-11-25時点で約3.0億ドル（11/24 3.0億ドル）＝枯渇の水準のまま。MMF残高は新しい週次値を取れず未更新（直近の記録は9/23時点7.94兆ドル）</summary>
-</entry>
-<entry>
-<title>米国の長期金利の内訳（実質利回り・市場の期待インフレ・期間の上乗せ）と、株の急落日に国債が買われたか — 2026-11-24</title>
-<link href="https://kaikei-media.github.io/o/t1-f10/"/>
-<id>https://kaikei-media.github.io/o/t1-f10/#2026-11-24@2026-11-27</id>
-<updated>2026-11-27T12:37:09+09:00</updated>
-<summary>名目10年 4.91%／実質10年 2.79%（11/20は2.77%）／市場の期待インフレ 2.12%（11/24）。名目は横ばいで、実質がわずかに上がり期待インフレが下がった</summary>
-</entry>
-<entry>
-<title>主要国の長期金利の水準（誰がいくらで貸したか。株価は使わないが金利は使う） — 2026-11-24</title>
-<link href="https://kaikei-media.github.io/o/t1-q7/"/>
-<id>https://kaikei-media.github.io/o/t1-q7/#2026-11-24@2026-11-27</id>
-<updated>2026-11-27T12:37:09+09:00</updated>
-<summary>米10年 4.91%（11/24）、米2年 4.63%、米30年 5.30%。11/20は10年4.92%・2年4.63%・30年5.31%でほぼ横ばい</summary>
 </entry>
 </feed>
