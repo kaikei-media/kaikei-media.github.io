@@ -5,7 +5,7 @@
  "attribution": "解経 / Kaikei — https://kaikei-media.github.io/",
  "snapshot": "latest",
  "temporal_coverage": "2024-06-01/2026-12-09",
- "count": 515,
+ "count": 517,
  "columns": [
   "item_id",
   "trend",
@@ -9810,6 +9810,44 @@
    "note_ja": "差は当方の計算。リポジトリ保存のCSV（data/fred）で確認",
    "note_en": "Gap is our calculation.",
    "page_url": "https://kaikei-media.github.io/o/t3-q14/"
+  },
+  {
+   "item_id": "T1-Q2",
+   "trend": "T1",
+   "kind": "quantity",
+   "cadence": "per_auction",
+   "unit": "x / %",
+   "name_ja": "米国債入札の応札倍率と間接落札比率 — 海外中銀がまだ引き受けているか",
+   "name_en": "Treasury auction bid-to-cover and indirect-bidder share — are foreign officials still taking paper?",
+   "date": "2026-12-08",
+   "recorded_at": "2026-12-11T07:04:56+09:00",
+   "value_ja": "12/8の10年債390億ドル: 落札利回り4.977%（入札前の取引水準4.982%・テール無し）・応札倍率2.64倍（前回2.46倍・平均2.60倍）・間接入札73.4%（前回61.2%）・直接22.59%・ディーラー4.00%。 11/10より需要は強い。",
+   "value_en": "Dec 8 10y ($39bn): 4.977%, bid-to-cover 2.64 (prior 2.46), indirect 73.4% (prior 61.2%), dealers 4.00%.",
+   "direction": "up",
+   "source_url": "https://www.morningstar.com/news/dow-jones/202612086572/us-10-year-treasury-auction-shows-strong-demand",
+   "source_label": "Dow Jones/Morningstar（二次。財務省の結果の報道）",
+   "note_ja": "一次資料は読めなかった（TreasuryDirectの12月の結果PDFは検索で確認できず）。直接・ディーラーの割合はinvestingLive（二次）。",
+   "note_en": "",
+   "page_url": "https://kaikei-media.github.io/o/t1-q2/"
+  },
+  {
+   "item_id": "T2-Q10",
+   "trend": "T2",
+   "kind": "quantity",
+   "cadence": "weekly",
+   "unit": "倍 / 隻",
+   "name_ja": "当局の発表と、独立系の計測との食い違い（数量の食い違い幅）",
+   "name_en": "Divergence between official statements and independent measurement",
+   "date": "2026-11-22",
+   "recorded_at": "2026-12-11T07:04:56+09:00",
+   "value_ja": "当局と独立系の数字の対はそろわなかった（食い違い幅は計算できない）。 独立系: Lloyd's List Intelligenceの12/3版で、イランに関係しない通航は11/16〜22の週が113隻（前週100隻・東行61・西行52）。イランの海峡当局の違反船リストは273隻（高リスク148隻）。米側の日付つき通航量の発言は見つからなかった。",
+   "value_en": "No matched official/independent pair; divergence not computable. LLI 3 Dec brief: non-Iran-linked transits 113 in week of 16-22 Nov (prior 100).",
+   "direction": "up",
+   "source_url": "https://www.lloydslistintelligence.com/resources/blog/strait-of-hormuz-brief-03-december-2026",
+   "source_label": "Lloyd's List Intelligence（独立系の自社集計・一次）",
+   "note_ja": "同社の週報は隔週になり、年末は休止（新年に再開）。",
+   "note_en": "",
+   "page_url": "https://kaikei-media.github.io/o/t2-q10/"
   }
  ]
 }
