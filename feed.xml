@@ -22,6 +22,20 @@
 <summary>当局と独立系の数字の対はそろわなかった（食い違い幅は計算できない）。 独立系: Lloyd&#x27;s List Intelligenceの12/3版で、イランに関係しない通航は11/16〜22の週が113隻（前週100隻・東行61・西行52）。イランの海峡当局の違反船リストは273隻（高リスク148隻）。米側の日付つき通航量の発言は見つからなかった。</summary>
 </entry>
 <entry>
+<title>主要品目の在庫日数、戦略備蓄の放出量 — 2026-12-04</title>
+<link href="https://kaikei-media.github.io/o/t2-q4/"/>
+<id>https://kaikei-media.github.io/o/t2-q4/#2026-12-04@2026-12-11</id>
+<updated>2026-12-11</updated>
+<summary>米SPR 2億6,710万バレル（12/04・米エネルギー省の在庫表）。11/27の週は2億7,046万バレル（EIA）から約−340万バレル。EIAの週次の記録で最も低い</summary>
+</entry>
+<entry>
+<title>Oracleの5年CDS（倒産に備える保険料）— 同じ格付けの社債全体と比べて、Oracleだけが離れているか — 2026-12-10</title>
+<link href="https://kaikei-media.github.io/o/t3-q19/"/>
+<id>https://kaikei-media.github.io/o/t3-q19/#2026-12-10@2026-12-11</id>
+<updated>2026-12-11</updated>
+<summary>Oracleの5年CDS 400bp超（12/10・1,000万ドルあたり年40万ドル超）。 前回の記録384.87bp（12/04）を上回る。投資適格の格付けが試されると報道</summary>
+</entry>
+<entry>
 <title>MMF残高とリバースレポ残高 — 短期に逃げているか — 2026-12-09</title>
 <link href="https://kaikei-media.github.io/o/t1-f1/"/>
 <id>https://kaikei-media.github.io/o/t1-f1/#2026-12-09@2026-12-10</id>
@@ -414,19 +428,5 @@
 <id>https://kaikei-media.github.io/o/t2-q9/#2026-11-19@2026-12-01</id>
 <updated>2026-12-01T05:29:24+09:00</updated>
 <summary>米軍のイラン港封鎖の拡大と、船への攻撃の件数: 10月34件（戦争開始以来の最多）、11月は19日までに16件（イラン側・米側の双方を含む）。11/7に米中央軍が兵器の補給路を断つ部隊を新設</summary>
-</entry>
-<entry>
-<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-11-30</title>
-<link href="https://kaikei-media.github.io/o/t2-q16/"/>
-<id>https://kaikei-media.github.io/o/t2-q16/#2026-11-30@2026-12-01</id>
-<updated>2026-12-01</updated>
-<summary>11/28〜30に見出しに出た日本の漏洩（見出し・二次）: ZOZO最大594万人（不正アクセス・日経）／GMOペパボのロリポップ51万件超・平文のパスワード約10〜12万件／フェリシモ167万件の恐れ（日経）／プレイドの「KARTE」（顧客体験の分析サービス）への不正アクセスの連鎖＝福岡ソフトバンクホークス約130万件・ライフネット生命最大約111万件・三井住友信託銀行の家計簿アプリ1,823件（日経の540万件〔11/27の値〕と同じ委託先）／NHK文化センター約121万人／IIJのISP向けメール基盤で最大30万件超（NHK・朝日）／大丸松坂屋の通販のアドレス帳約88万件／日鉄ソリューションズの外為サービス「CrossMeetz」への不正アクセスで山形銀行の法人の外国送金依頼情報が漏洩／RUNNET最大1.4万人／福岡県警の職員情報1万人超の疑い</summary>
-</entry>
-<entry>
-<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-11-30</title>
-<link href="https://kaikei-media.github.io/o/t2-q17/"/>
-<id>https://kaikei-media.github.io/o/t2-q17/#2026-11-30@2026-12-01</id>
-<updated>2026-12-01</updated>
-<summary>11/28〜30の見出し（二次）: 韓国のインターネット郵便局で約73万人の個人情報流出・KTスカイライフ約7万件・韓国投資貯蓄銀行8.66万人・新韓銀行ベトナム法人がネット取引を一時停止（不正アクセスの試み）／中南米の暗号資産取引所Budaが外部の会計システム経由で19万人流出／米Aflacの漏洩の集団訴訟（2,265万人）／AmazonがAIのエージェント（Cairn）が医療画像の道具MONAI Labelの未知の欠陥を見つけたと発表・自律型のAIエージェントが未知の欠陥を悪用との報道／Chromeの実際に悪用された欠陥／WordPressのプラグインの未知の欠陥の束が地下市場に／豪州準備銀行がAIを使ったサイバー攻撃への警告に同調／政府と公共: カナダ政府がAIの道具を使う攻撃者に政府のネットワークを侵されたと発表・一部の公共サイトが止まる恐れ（NBC・Guardian）・英国の雇用</summary>
 </entry>
 </feed>
