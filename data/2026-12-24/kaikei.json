@@ -5,7 +5,7 @@
  "attribution": "解経 / Kaikei — https://kaikei-media.github.io/",
  "snapshot": "2026-12-24",
  "temporal_coverage": "2024-06-01/2026-12-22",
- "count": 539,
+ "count": 541,
  "columns": [
   "item_id",
   "trend",
@@ -10266,6 +10266,44 @@
    "note_ja": "差は当方の計算。リポジトリ保存のCSV（data/fred）で確認",
    "note_en": "Gap is our calculation.",
    "page_url": "https://kaikei-media.github.io/o/t3-q14/"
+  },
+  {
+   "item_id": "T1-F2",
+   "trend": "T1",
+   "kind": "flow",
+   "cadence": "monthly",
+   "unit": "t",
+   "name_ja": "金ETFの現物保有トン数（価格ではなく現物の増減）",
+   "name_en": "Physical gold held by ETFs (tonnes, not price)",
+   "date": "2026-11-30",
+   "recorded_at": "2026-12-24T10:22:19+09:00",
+   "value_ja": "世界の金ETF保有 4,254トン（11月に純流出、4か月続いた流入が止まった。10月末4,275トンから約−21トン）。流出額は約16億ドル、北米が流出の大半。運用残高は−7%の5,020億ドル。2026年累計は+225トン",
+   "value_en": "",
+   "direction": "down",
+   "source_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
+   "source_label": "World Gold Council「Gold ETF Flows: November 2026」2026-12-08公表（一次のページ。トン数・額は検索結果の二次の要約FXStreet・GoldSilver経由）",
+   "note_ja": "一次資料は本文を開けず、数字は二次の要約による。地域別では欧州・アジアは年初来で流入超。",
+   "note_en": "",
+   "page_url": "https://kaikei-media.github.io/o/t1-f2/"
+  },
+  {
+   "item_id": "T1-Q5",
+   "trend": "T1",
+   "kind": "quantity",
+   "cadence": "weekly",
+   "unit": "USD tn",
+   "name_ja": "FRBの保有残高 — 買っているか減らしているか",
+   "name_en": "Fed balance sheet holdings — buying or shrinking?",
+   "date": "2026-12-16",
+   "recorded_at": "2026-12-24T10:22:19+09:00",
+   "value_ja": "FRBの米国債保有 約4兆6,030億ドル（12/16水曜残高と読めるが列は未確認）。週平均は約4兆6,066億ドルで前週比+約35億ドル。証券保有の合計は約6兆4,700億ドルでほぼ横ばい",
+   "value_en": "",
+   "direction": "flat",
+   "source_url": "https://www.federalreserve.gov/releases/h41/20261217/",
+   "source_label": "Federal Reserve H.4.1 (release Dec 17, 2026)（一次・検索結果の引用経由）",
+   "note_ja": "WebFetchが許可されず検索結果の引用から取得。水曜残高か週平均かの列の区別は未確認。国債は微増で、緩やかな増加が続く。",
+   "note_en": "",
+   "page_url": "https://kaikei-media.github.io/o/t1-q5/"
   }
  ]
 }

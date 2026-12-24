@@ -4,9 +4,23 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2026-12-24T00:07:41+09:00</updated>
+<updated>2026-12-24T10:22:19+09:00</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>金ETFの現物保有トン数（価格ではなく現物の増減） — 2026-11-30</title>
+<link href="https://kaikei-media.github.io/o/t1-f2/"/>
+<id>https://kaikei-media.github.io/o/t1-f2/#2026-11-30@2026-12-24</id>
+<updated>2026-12-24T10:22:19+09:00</updated>
+<summary>世界の金ETF保有 4,254トン（11月に純流出、4か月続いた流入が止まった。10月末4,275トンから約−21トン）。流出額は約16億ドル、北米が流出の大半。運用残高は−7%の5,020億ドル。2026年累計は+225トン</summary>
+</entry>
+<entry>
+<title>FRBの保有残高 — 買っているか減らしているか — 2026-12-16</title>
+<link href="https://kaikei-media.github.io/o/t1-q5/"/>
+<id>https://kaikei-media.github.io/o/t1-q5/#2026-12-16@2026-12-24</id>
+<updated>2026-12-24T10:22:19+09:00</updated>
+<summary>FRBの米国債保有 約4兆6,030億ドル（12/16水曜残高と読めるが列は未確認）。週平均は約4兆6,066億ドルで前週比+約35億ドル。証券保有の合計は約6兆4,700億ドルでほぼ横ばい</summary>
+</entry>
 <entry>
 <title>MMF残高とリバースレポ残高 — 短期に逃げているか — 2026-12-22</title>
 <link href="https://kaikei-media.github.io/o/t1-f1/"/>
@@ -414,19 +428,5 @@
 <id>https://kaikei-media.github.io/o/t1-f7/#2026-12-02@2026-12-04</id>
 <updated>2026-12-04T19:37:42+09:00</updated>
 <summary>10年の実質利回り +2.91%（11/30は+2.78%）。期待インフレは2.16%（12/2。12/3は2.13%）。強くプラスのまま、実質は3日で+0.13ポイント上がった。 金融抑圧の条件（実質マイナス）を満たしていない。</summary>
-</entry>
-<entry>
-<title>主要国の長期金利の水準（誰がいくらで貸したか。株価は使わないが金利は使う） — 2026-12-02</title>
-<link href="https://kaikei-media.github.io/o/t1-q7/"/>
-<id>https://kaikei-media.github.io/o/t1-q7/#2026-12-02@2026-12-04</id>
-<updated>2026-12-04T19:37:42+09:00</updated>
-<summary>米10年 5.07%（12/2）、米2年 4.86%、米30年 5.42%。11/30は10年4.93%・2年4.74%・30年5.31%。3日で10年+0.14ポイント、2年+0.12ポイント、30年+0.11ポイント上がった</summary>
-</entry>
-<entry>
-<title>米ハイイールド社債のCCC格以下とBB格のスプレッド差 — 最下層だけが切り離されているか — 2026-12-02</title>
-<link href="https://kaikei-media.github.io/o/t3-q14/"/>
-<id>https://kaikei-media.github.io/o/t3-q14/#2026-12-02@2026-12-04</id>
-<updated>2026-12-04T19:37:42+09:00</updated>
-<summary>CCC以下 13.46%（12/2）、BB 2.04%。差は11.42ポイント（11/30の11.58から縮小）。CCCは11/27の14.09%から−0.63ポイント</summary>
 </entry>
 </feed>
