@@ -5,7 +5,7 @@
  "attribution": "解経 / Kaikei — https://kaikei-media.github.io/",
  "snapshot": "latest",
  "temporal_coverage": "2024-06-01/2026-12-22",
- "count": 541,
+ "count": 543,
  "columns": [
   "item_id",
   "trend",
@@ -10304,6 +10304,44 @@
    "note_ja": "WebFetchが許可されず検索結果の引用から取得。水曜残高か週平均かの列の区別は未確認。国債は微増で、緩やかな増加が続く。",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t1-q5/"
+  },
+  {
+   "item_id": "T1-F7",
+   "trend": "T1",
+   "kind": "flow",
+   "cadence": "weekly",
+   "unit": "%",
+   "name_ja": "米国債の実質利回り — 金融抑圧が効いているかどうかの判定（実質マイナスでなければ、目減りは起きていない）",
+   "name_en": "US Treasury real yields — whether financial repression is actually working",
+   "date": "2026-12-22",
+   "recorded_at": "2026-12-25T10:14:55+09:00",
+   "value_ja": "10年の実質利回り +2.86%（12/8は+2.88%）。期待インフレは2.17%（12/24。12/22は2.16%）。強くプラスのまま。 金融抑圧の条件（実質マイナス）を満たしていない。",
+   "value_en": "Ten-year real yield +2.86% (+2.88% on Dec 8). Breakeven 2.16% (Dec 22), 2.17% (Dec 24). Still strongly positive.",
+   "direction": "flat",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "source_label": "FRED DFII10・T10YIE（2026-12-22の値、一次のミラー）",
+   "note_ja": "名目10年は5.02%（DGS10・12/22）。実質利回りの最新は12/22で、12/23・24分は未公表",
+   "note_en": "Nominal 10Y 5.02%.",
+   "page_url": "https://kaikei-media.github.io/o/t1-f7/"
+  },
+  {
+   "item_id": "T3-D3",
+   "trend": "T3",
+   "kind": "quantity",
+   "cadence": "biweekly",
+   "unit": "% of firms",
+   "name_ja": "米企業のAI利用率（センサス局BTOS・過去2週間にAIを使って製品やサービスを作った企業の割合）",
+   "name_en": "US firms using AI (Census BTOS): share of firms that used AI to produce goods or services in the last two weeks",
+   "date": "2026-12-13",
+   "recorded_at": "2026-12-25T10:14:55+09:00",
+   "value_ja": "24.7%(過去2週間にAIを使った企業の割合、全国。収集期間2026-11-30〜12-13)。前回11/29の24.6%から+0.1ポイント。今後6か月の予定利用率は28.3%→29.0%",
+   "value_en": "24.7% of U.S. businesses used AI in the last two weeks (national; period 2026-11-30 to 12-13). +0.1pt from 24.6%. Expected use in next six months: 28.3% to 29.0%",
+   "direction": "up",
+   "source_url": "https://www.census.gov/hfp/btos/ai_national.json",
+   "source_label": "U.S. Census Bureau, Business Trends and Outlook Survey — AI supplement（一次データファイル ai_national.json。業種別・規模別は今回取っていない）",
+   "note_ja": "24〜25%台の横ばいが続く。予定利用率は29.0%と今回の系列で最高。逆方向の合図(⑧)は続いている。小数第1位の丸めで、標準誤差は見ていない",
+   "note_en": "Flat at 24-25%; expected use 29.0% is the series high. Rounded; standard errors not checked.",
+   "page_url": "https://kaikei-media.github.io/o/t3-d3/"
   }
  ]
 }
