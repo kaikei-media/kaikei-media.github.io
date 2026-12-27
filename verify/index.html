@@ -142,6 +142,7 @@ footer{margin-top:40px;color:var(--ink3);font-size:.8rem;border-top:1px solid va
 <p class="lead">各日の記録は「その日のCSVの指紋」と「前日の鎖の値」を合わせてもう一度ハッシュを取った値を持ちます。<b>1日でも中身を変えるか、1日でも抜き取ると、それ以降の鎖が全部合わなくなります。</b></p>
 <p class="lead"><code>curl -O https://kaikei-media.github.io/data/chain.jsonl</code></p>
 <p class="lead">各行の <code>chain</code> が <code>sha256(prev + sha256)</code> になっているかを確かめてください。最初の行の <code>prev</code> は 0 が64個です。</p>
+<p class="lead">自動の仕事が失敗して、固定版の無い日があります。鎖は、その前の日と次の日をつないでいます。無い日は <a href="../data/">データ</a> のページに全部並べています。</p>
 
 <h2>これで証明できること・できないこと</h2>
 <p class="lead"><b>証明できること:</b> この内容が、この時刻より前に存在していたこと。そして、後から書き換えられていないこと。</p>

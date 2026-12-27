@@ -142,6 +142,7 @@ footer{margin-top:40px;color:var(--ink3);font-size:.8rem;border-top:1px solid va
 <p class="lead">Each day's entry hashes together that day's CSV fingerprint and the previous day's chain value. <b>Change one day, or remove one day, and every later link fails.</b></p>
 <p class="lead"><code>curl -O https://kaikei-media.github.io/data/chain.jsonl</code></p>
 <p class="lead">Check that each row's <code>chain</code> equals <code>sha256(prev + sha256)</code>. The first row's <code>prev</code> is 64 zeros.</p>
+<p class="lead">Some days have no snapshot because the automated job failed; the chain links the day before to the day after. Every such day is listed on the <a href="../data/">Data</a> page.</p>
 
 <h2>What this proves, and what it does not</h2>
 <p class="lead"><b>Proved:</b> this content existed before this time, and has not been altered since.</p>
