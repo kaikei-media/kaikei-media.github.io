@@ -4,9 +4,16 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2026-12-28T09:56:59+09:00</updated>
+<updated>2026-12-29</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>米国の長期金利の内訳（実質利回り・市場の期待インフレ・期間の上乗せ）と、株の急落日に国債が買われたか — 2026-12-24</title>
+<link href="https://kaikei-media.github.io/o/t1-f10/"/>
+<id>https://kaikei-media.github.io/o/t1-f10/#2026-12-24@2026-12-29</id>
+<updated>2026-12-29</updated>
+<summary>名目10年 5.04%／実質10年 2.87%／市場の期待インフレ 2.17%（12/24）。12/18（4.98%／2.84%／2.14%）から名目+0.06ポイント、実質+0.03ポイント、期待インフレ+0.03ポイント。12/21〜24のS&amp;P500は1日の下げが1%未満で、−3%以上の急落日は無く、国債が買われたかを見る場面は無かった</summary>
+</entry>
 <entry>
 <title>日本の原油輸入のホルムズ依存度と、迂回路（東西パイプライン・フジャイラ）の稼働 — 2026-12-28</title>
 <link href="https://kaikei-media.github.io/o/t2-q11/"/>
@@ -20,6 +27,13 @@
 <id>https://kaikei-media.github.io/o/t2-q12/#2026-12-28@2026-12-28</id>
 <updated>2026-12-28T09:56:59+09:00</updated>
 <summary>資源エネルギー庁の石油備蓄の新しい版は、検索では12月分が見つからなかった（日次の最新記録は10/25時点の合計200日分）</summary>
+</entry>
+<entry>
+<title>高圧変圧器・開閉装置の納期（AI工場を完成させる難易度） — 2026-07-09</title>
+<link href="https://kaikei-media.github.io/o/t3-q7/"/>
+<id>https://kaikei-media.github.io/o/t3-q7/#2026-07-09@2026-12-28</id>
+<updated>2026-12-28T07:01:25.570424+00:00</updated>
+<summary>Wood Mackenzieの分析者（Reuters 7/09）: 発電所の昇圧用の変圧器の納期は2026年1〜3月期に160週超（2024年平均143週）、高圧の遮断器は2025年後半に125週（2023年77週）。大型の変圧器は2020〜21年の約1年から数年に。電力会社（Roseville）は大型の変電所の変圧器を約5年前に買うようになった</summary>
 </entry>
 <entry>
 <title>外国人の米国債買い越し額 — 2026-10-31</title>
@@ -412,19 +426,5 @@
 <id>https://kaikei-media.github.io/o/t1-q7/#2026-12-08@2026-12-10</id>
 <updated>2026-12-10T18:25:45+09:00</updated>
 <summary>米10年 5.01%（12/8）、米2年 4.83%、米30年 5.38%。12/2は10年5.07%・2年4.86%・30年5.42%。10年−0.06ポイント、2年−0.03ポイント、30年−0.04ポイント</summary>
-</entry>
-<entry>
-<title>米ハイイールド社債のCCC格以下とBB格のスプレッド差 — 最下層だけが切り離されているか — 2026-12-08</title>
-<link href="https://kaikei-media.github.io/o/t3-q14/"/>
-<id>https://kaikei-media.github.io/o/t3-q14/#2026-12-08@2026-12-10</id>
-<updated>2026-12-10T18:25:45+09:00</updated>
-<summary>CCC以下 13.59%（12/8）、BB 2.14%。差は11.45ポイント（12/2の11.42からほぼ同じ）。CCCは12/2の13.46%から+0.13ポイント</summary>
-</entry>
-<entry>
-<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-09</title>
-<link href="https://kaikei-media.github.io/o/t2-q16/"/>
-<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-09@2026-12-10</id>
-<updated>2026-12-10</updated>
-<summary>12/09に見出しに出た日本の漏洩（見出し・二次）: WOWOWで531万件余の漏洩の可能性（NHK）／モンベルで顧客情報・延べ約439万件（元会員・ふるさと納税の申込者も・CNET Japan）／ハンコヤドットコムで最大約291万件／日本サッカー協会のJFA Passportへの攻撃で約250万件＝100万人超が4件。 ほか: ヤマダ（リフォームの見積もり）最大99万件（日経）／東京電力「くらしサポート」91万件超（読売）＝電力会社の顧客の基盤／カーブスの運営会社が委託先経由で最大32万件／富国生命のマイページの不正アクセスで契約者32万人の漏洩が確定（12/08の値はNHKの約52万人。見出しの数の食い違いは本文未読）。集計: MM総研が国内の情報漏洩を約6億6,600万件（前年通年の約13.4倍）と発表。侵入から公表までの日数は見出しに無い</summary>
 </entry>
 </feed>

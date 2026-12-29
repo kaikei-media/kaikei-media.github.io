@@ -5,7 +5,7 @@
  "attribution": "解経 / Kaikei — https://kaikei-media.github.io/",
  "snapshot": "latest",
  "temporal_coverage": "2024-06-01/2026-12-28",
- "count": 570,
+ "count": 572,
  "columns": [
   "item_id",
   "trend",
@@ -10586,7 +10586,7 @@
    "direction": "down",
    "source_url": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651",
    "source_label": "Gulf News・gCaptain・Straits.live（UKMTO・JMICを伝えた二次）",
-   "note_ja": "一次（UKMTOの週報の原本）は読めなかった。12/3の記録（Lloyd's Listの区分）とは数え方が違い直接比べられない。スエズは12月前半726隻（前年同期531隻・+36.7%・二次）",
+   "note_ja": "一次（UKMTOの週報の原本）は読めなかった。12/3の記録（Lloyd's Listの区分）とは数え方が違い直接比べられない。スエズは12月前半726隻（前年同期531隻・+36.7%・二次） 【2026-12-28 毎日の片付け】一次資料は読めなかった（UKMTOの12月の週報の原本は検索で見つからなかった。ukmto.org で見つかったのは8月までの注意報の PDF だけ https://www.ukmto.org/-/media/ukmto/products/update-087-jmic-advisory-note-20-august.pdf ）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t2-q1/"
   },
@@ -10605,7 +10605,7 @@
    "direction": "flat",
    "source_url": "https://straits.live/briefs/2026-12-24",
    "source_label": "Straits.live（集約サイト・二次）",
-   "note_ja": "Lloyd's Listの週報は年末は休止。数字の対が作れなかったことの記録",
+   "note_ja": "Lloyd's Listの週報は年末は休止。数字の対が作れなかったことの記録 【2026-12-28 毎日の片付け】一次資料なし（当局と独立系の数字の対そのものが無く、食い違い幅を作る元の数字が無い）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t2-q10/"
   },
@@ -10662,7 +10662,7 @@
    "direction": "flat",
    "source_url": "https://www.cna.com.tw/news/aipl/202612230276.aspx",
    "source_label": "中央通信社（国防部の発表を伝えた二次）",
-   "note_ja": "国防部の頁は作業場所から開けない（一次は読めなかった）。台湾海峡の商船通航は見つからなかった",
+   "note_ja": "国防部の頁は作業場所から開けない（一次は読めなかった）。台湾海峡の商船通航は見つからなかった 【2026-12-28 毎日の片付け】一次資料は読めなかった（台湾国防部の即時軍事動態 https://www.mnd.gov.tw/ は、この回も開けなかった）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t2-q7/"
   },
@@ -10681,7 +10681,7 @@
    "direction": "flat",
    "source_url": "https://singjupost.com/transcript-microsoft-q1-2027-earnings-call/",
    "source_label": "決算説明会の書き起こし・報道（二次）",
-   "note_ja": "AI由来の寄与の開示は3社とも見つからなかった。一次（10-Q）は開いていない",
+   "note_ja": "AI由来の寄与の開示は3社とも見つからなかった。一次（10-Q）は開いていない 【2026-12-28 毎日の片付け】一次資料は読めなかった（3社の10-Qはこの作業場所から開けない https://www.sec.gov/ 。AI由来の寄与の開示は一次でも無いと見られるが確かめていない）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t3-d4/"
   },
@@ -10738,7 +10738,7 @@
    "direction": "up",
    "source_url": "https://thevaultreport.com/charts/lme/copper/2026-12-16",
    "source_label": "SMM集計・Vault Report（二次）",
-   "note_ja": "LMEとCOMEXの公式報告は開いていない。前回の値（9/11・LME 23.4万トン）から約11.7万トン増",
+   "note_ja": "LMEとCOMEXの公式報告は開いていない。前回の値（9/11・LME 23.4万トン）から約11.7万トン増 【2026-12-28 毎日の片付け】一次資料は読めなかった（LMEの在庫の公式の報告 https://www.lme.com/ とCOMEXの倉庫の報告 https://www.cmegroup.com/ は、この回は開いていない＝検索の回数の上限の内で当て直せなかった）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t3-q10/"
   },
@@ -10757,7 +10757,7 @@
    "direction": "up",
    "source_url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/122426-ai-data-centers-180-mw-load-set-for-ector-county-texas-with-on-site-power",
    "source_label": "S&P Global・DCD（二次）",
-   "note_ja": "一次（SECの提出書類）は開いていない。月次の合計MWは作れていない",
+   "note_ja": "一次（SECの提出書類）は開いていない。月次の合計MWは作れていない 【2026-12-28 毎日の片付け】一次資料は読めなかった（契約の一次はSECの提出書類だが、この作業場所はSECの本文を開けない https://www.sec.gov/ ）",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t3-q2/"
   },
@@ -10819,6 +10819,25 @@
    "page_url": "https://kaikei-media.github.io/o/t3-q7/"
   },
   {
+   "item_id": "T3-Q7",
+   "trend": "T3",
+   "kind": "quantity",
+   "cadence": "quarterly",
+   "unit": "weeks",
+   "name_ja": "高圧変圧器・開閉装置の納期（AI工場を完成させる難易度）",
+   "name_en": "HV transformer and switchgear lead times (difficulty of finishing an AI factory)",
+   "date": "2026-07-09",
+   "recorded_at": "2026-12-28T07:01:25.570424+00:00",
+   "value_ja": "Wood Mackenzieの分析者（Reuters 7/09）: 発電所の昇圧用の変圧器の納期は2026年1〜3月期に160週超（2024年平均143週）、高圧の遮断器は2025年後半に125週（2023年77週）。大型の変圧器は2020〜21年の約1年から数年に。電力会社（Roseville）は大型の変電所の変圧器を約5年前に買うようになった",
+   "value_en": "",
+   "direction": "up",
+   "source_url": "https://cybernews.com/tech/data-center-power-utilities-grid-equipment/",
+   "source_label": "Reuters（Cybernewsの転載・Wood Mackenzieの分析者の話を伝えた二次）",
+   "note_ja": "【2026-12-28 毎日の片付け】5/11の値より新しい値を探した。これより新しい一次の数字は見つからなかった。Wood Mackenzieの報告そのものは有料で、一次資料は読めなかった（https://www.woodmac.com/reports/power-markets-the-new-normal-for-us-transformer-supply-chains-150445599/ ）",
+   "note_en": "",
+   "page_url": "https://kaikei-media.github.io/o/t3-q7/"
+  },
+  {
    "item_id": "T2-Q11",
    "trend": "T2",
    "kind": "quantity",
@@ -10855,6 +10874,25 @@
    "note_ja": "一次資料は読めなかった（PDFは開けず、検索にも12月分が出ない）。公表元は止まっていない可能性が高い。推測では埋めない。",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t2-q12/"
+  },
+  {
+   "item_id": "T1-F10",
+   "trend": "T1",
+   "kind": "flow",
+   "cadence": "weekly",
+   "unit": "%",
+   "name_ja": "米国の長期金利の内訳（実質利回り・市場の期待インフレ・期間の上乗せ）と、株の急落日に国債が買われたか",
+   "name_en": "Decomposition of US long yields (real, breakeven, term premium) and whether Treasuries rallied on equity crash days",
+   "date": "2026-12-24",
+   "recorded_at": "2026-12-29",
+   "value_ja": "名目10年 5.04%／実質10年 2.87%／市場の期待インフレ 2.17%（12/24）。12/18（4.98%／2.84%／2.14%）から名目+0.06ポイント、実質+0.03ポイント、期待インフレ+0.03ポイント。12/21〜24のS&P500は1日の下げが1%未満で、−3%以上の急落日は無く、国債が買われたかを見る場面は無かった",
+   "value_en": "",
+   "direction": "up",
+   "source_url": "https://fred.stlouisfed.org/series/DFII10",
+   "source_label": "FRB H.15をFREDが収めた系列 DGS10・DFII10・T10YIE・SP500（一次・data/fred）",
+   "note_ja": "期間の上乗せは取得していない。12/25は米国の休場。名目10年は5%台を保つ",
+   "note_en": "",
+   "page_url": "https://kaikei-media.github.io/o/t1-f10/"
   }
  ]
 }
