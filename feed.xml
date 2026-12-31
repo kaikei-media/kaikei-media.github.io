@@ -4,9 +4,16 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2026-12-30T10:51:26+09:00</updated>
+<updated>2026-12-31T10:39:24+09:00</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>FRBの保有残高 — 買っているか減らしているか — 2026-12-23</title>
+<link href="https://kaikei-media.github.io/o/t1-q5/"/>
+<id>https://kaikei-media.github.io/o/t1-q5/#2026-12-23@2026-12-31</id>
+<updated>2026-12-31T10:39:24+09:00</updated>
+<summary>FRBの米国債保有 4兆6,138億ドル(12/23水曜残高)。週平均は4兆6,103億ドルで前週比+73億ドル、前年同週比+3,924億ドル。証券保有の合計は水曜残高6兆4,832億ドル(週平均6兆4,811億ドル・前週比+63億ドル)</summary>
+</entry>
 <entry>
 <title>MMF残高とリバースレポ残高 — 短期に逃げているか — 2026-12-29</title>
 <link href="https://kaikei-media.github.io/o/t1-f1/"/>
@@ -34,6 +41,20 @@
 <id>https://kaikei-media.github.io/o/t3-q14/#2026-12-28@2026-12-30</id>
 <updated>2026-12-30T10:51:26+09:00</updated>
 <summary>CCC以下 13.39%（12/28）、BB 2.05%。差は11.34ポイント（12/21の11.32からほぼ同じ）。CCCは12/21の13.42%から−0.03ポイント</summary>
+</entry>
+<entry>
+<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-29</title>
+<link href="https://kaikei-media.github.io/o/t2-q16/"/>
+<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-29@2026-12-30</id>
+<updated>2026-12-30</updated>
+<summary>12/29に見出しに出た日本の漏洩と被害（見出し・二次）: ソフマップ 顧客情報11万件余（NHK）・天地人への不正アクセスで福島市など水道データ最大13万件（BigGo）・政府の資料（ファイル共有の基盤）職員ら約6.1万件の続報（読売・四国新聞）・MS&amp;AD（三井住友海上など）キャリア採用の候補者情報 最大約2.29万件（日経・共同の各紙）・ベネッセの会員サイト 会員番号約2.3万件・タレントX（応募者管理サービス）でソニーグループや日立にも影響（日経）・トレジャーファクトリー 決済画面の改ざんでカード情報を含む顧客情報の漏洩の恐れ（日経）・東京電力パワーグリッドが不正アクセスの疑いで電気の新増設のWeb受付を停止（12/28）。海外の日本向け: 韓国法務部への不正アクセスで外国人の個人情報39万件超（Yahoo）。</summary>
+</entry>
+<entry>
+<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-29</title>
+<link href="https://kaikei-media.github.io/o/t2-q17/"/>
+<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-29@2026-12-30</id>
+<updated>2026-12-30</updated>
+<summary>12/29〜30の見出し（二次）: 当局: 米ワイオミング州がサイバー攻撃で非常事態を宣言し州兵を動員（Washington Post）・ベルギーの仏語圏の地域政府に大きなサイバーの事故（Reuters）。金融: クリスマスの3日間で10か国の銀行が攻撃を受け中国本土の企業に数千万円規模の損失・中国の銀行と企業が決済の管理を強化（Bloomberg・BigGo）・AIを使った攻撃に銀行業界が対策予算「青天井」（Reuters・ニューズウィーク日本版）・英Vodafoneの英国の顧客2.5万人未満の銀行口座番号などにアクセスの恐れ。企業: Citrixの端末管理のクラウドから顧客データが盗まれ、認証情報の入れ替えを要請（The Hacker News）。AIの悪用: 北朝鮮の攻撃者がGemini・Claude・ChatGPT・Grokを使って偽のビデオ通話の暗号資産詐欺（TechSpot）。</summary>
 </entry>
 <entry>
 <title>米国の長期金利の内訳（実質利回り・市場の期待インフレ・期間の上乗せ）と、株の急落日に国債が買われたか — 2026-12-24</title>
@@ -405,26 +426,5 @@
 <id>https://kaikei-media.github.io/o/t2-q17/#2026-12-15@2026-12-16</id>
 <updated>2026-12-16</updated>
 <summary>12/10〜15の見出し（二次）: 悪用中の欠陥が続く: Microsoft IISの別のゼロデイ（CVE-2026-105519・緊急の修正）・Fortinet FortiManagerの認証回避・Palo Alto PAN-OSのSAML・F5（AIの防御製品を含む）・NetScalerのゼロデイと起動の段階に潜む不正なプログラム・Mitel MiCollab・iOSのサンドボックス脱出・Vite・WhatsApp。漏洩: シンガポールのチャンギ空港で170万人の旅券情報（クラウド環境）／韓国のLOTTE ON 714万人・カンナムオンニ172万人／Woolworths 1,400万件／香港で医療・金融など180万人／FBIの採用の仕組みで10万人超。金融の基盤: インドの銀行の決済の基盤にランサムウェアで大規模な決済障害（CloudSEK）／ニュージーランド準備銀行がサイトを一時停止</summary>
-</entry>
-<entry>
-<title>Oracleの5年CDS（倒産に備える保険料）— 同じ格付けの社債全体と比べて、Oracleだけが離れているか — 2026-12-15</title>
-<link href="https://kaikei-media.github.io/o/t3-q19/"/>
-<id>https://kaikei-media.github.io/o/t3-q19/#2026-12-15@2026-12-16</id>
-<updated>2026-12-16</updated>
-<summary>Oracleの5年CDS 373.9bp（12/15）。 前回の記録406bp（12/11）から約32bp縮小。決算（12/14）の後</summary>
-</entry>
-<entry>
-<title>Oracleの5年CDS（倒産に備える保険料）— 同じ格付けの社債全体と比べて、Oracleだけが離れているか — 2026-12-07</title>
-<link href="https://kaikei-media.github.io/o/t3-q19/"/>
-<id>https://kaikei-media.github.io/o/t3-q19/#2026-12-07@2026-12-15</id>
-<updated>2026-12-15</updated>
-<summary>Oracleの5年CDS 399.7bp（12/07）。 12/04の384.87bpから上がり、12/10に400bpを超える前の値</summary>
-</entry>
-<entry>
-<title>Oracleの5年CDS（倒産に備える保険料）— 同じ格付けの社債全体と比べて、Oracleだけが離れているか — 2026-12-11</title>
-<link href="https://kaikei-media.github.io/o/t3-q19/"/>
-<id>https://kaikei-media.github.io/o/t3-q19/#2026-12-11@2026-12-15</id>
-<updated>2026-12-15</updated>
-<summary>Oracleの5年CDS 406bp（12/11）。 前回の記録400bp超（12/10）とほぼ同じ高さ。決算（12/14）の前</summary>
 </entry>
 </feed>
