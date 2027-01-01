@@ -4,8 +4,8 @@
  "license_name": "CC BY 4.0",
  "attribution": "解経 / Kaikei — https://kaikei-media.github.io/",
  "snapshot": "latest",
- "temporal_coverage": "2024-06-01/2026-12-29",
- "count": 582,
+ "temporal_coverage": "2024-06-01/2026-12-30",
+ "count": 585,
  "columns": [
   "item_id",
   "trend",
@@ -11066,6 +11066,44 @@
    "page_url": "https://kaikei-media.github.io/o/t3-q14/"
   },
   {
+   "item_id": "T2-Q16",
+   "trend": "T2",
+   "kind": "quantity",
+   "cadence": "weekly",
+   "unit": "件",
+   "name_ja": "日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数）",
+   "name_en": "Large data breaches in Japan: count, speed and route (via vendors, days from intrusion to disclosure)",
+   "date": "2026-12-30",
+   "recorded_at": "2026-12-31",
+   "value_ja": "12/30に見出しに出た日本の漏洩と被害（見出し・二次）: 小学館への不正アクセスで最大228万人分の個人情報の漏洩の恐れ（西日本新聞me）・TOKIUM（請求書の電子化の会社）の請求書アップロードサイトで漏洩、9月の登録情報は推計約47万件（NOVAIST）・マツダが不正アクセスで取引先のメールアドレスなど約1万件の漏洩の恐れ（日経）。政府の資料の約6万件の続報（まとめサイト・出所が弱い）。",
+   "value_en": "",
+   "direction": "up",
+   "source_url": "https://news.google.com/",
+   "source_label": "二次（GoogleニュースのRSSの見出し・本文未読）",
+   "note_ja": "一次資料なし（見出しの集計。各社の発表は開いていない）。毎日の片付けが点検24節の見出しから記録",
+   "note_en": "",
+   "page_url": "https://kaikei-media.github.io/o/t2-q16/"
+  },
+  {
+   "item_id": "T2-Q17",
+   "trend": "T2",
+   "kind": "quantity",
+   "cadence": "weekly",
+   "unit": "件",
+   "name_ja": "世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案",
+   "name_en": "Global cyberattacks: incidents that halted listed companies' production or shipping, and official statements by governments or AI firms that attackers used AI",
+   "date": "2026-12-30",
+   "recorded_at": "2026-12-31",
+   "value_ja": "12/30〜31の見出し（二次）: 金融: アジアの銀行へのサイバー攻撃で約2,000万ドルの不正送金・顧客の待ち時間が延びうる・金融の拠点を直撃したAIを使った攻撃で銀行が補償を約束（Bloomberg）・欧州とアジアの銀行が手作業の確認を戻し守りを固める（The Independent）・英国の中央銀行の幹部が、攻撃が1年で倍増し家庭が5週間で約290億円相当の現金を余分に持ったとして現金の備えを呼びかけ（BigGo）。AIの会社: AnthropicがGoogleのAIの盗難の公表と同じ頃に失敗に終わった侵入の試みを受けた（Reuters）。欠陥: Linuxのカーネルの欠陥 ConfusedTCP（CVE-2026-157840）・端末ソフトRocket Terminal Emulatorの欠陥（CVE-2026-155261）が攻撃に使われている・iPhoneの攻撃コードが銀行や学校など約2,000のサイトで見つかった（The Next Web）。当局と大きな相手: フランスの首相が「サイバー攻撃の波」に直面していると発言（Euronews）・豪Woolworthsが攻撃で10億ドルの売上を失ったと発表、David Jonesはギフトカードを止めた（The Guardian）・日本の銀行界もAIで増す脅威への対応を迫られた（時事）。",
+   "value_en": "",
+   "direction": "up",
+   "source_url": "https://news.google.com/",
+   "source_label": "二次（GoogleニュースのRSSの見出し・本文未読）",
+   "note_ja": "一次資料なし（見出しの集計）。毎日の片付けが点検24・25節の見出しから記録",
+   "note_en": "",
+   "page_url": "https://kaikei-media.github.io/o/t2-q17/"
+  },
+  {
    "item_id": "T1-Q5",
    "trend": "T1",
    "kind": "quantity",
@@ -11083,6 +11121,25 @@
    "note_ja": "クリスマスのため公表は12/28（月）。水曜残高と週平均の列を区別して読んだ。国債は前年から約3,900億ドル増え、緩やかな増加が続く。",
    "note_en": "",
    "page_url": "https://kaikei-media.github.io/o/t1-q5/"
+  },
+  {
+   "item_id": "T2-Q1",
+   "trend": "T2",
+   "kind": "quantity",
+   "cadence": "weekly",
+   "unit": "vessels / t",
+   "name_ja": "ホルムズ・スエズ・パナマの通航隻数とトン数",
+   "name_en": "Transits and tonnage through Hormuz, Suez, Panama",
+   "date": "2026-12-26",
+   "recorded_at": "2027-01-01T10:52:40+09:00",
+   "value_ja": "米軍が12/24〜26に仲介したホルムズの通航は105隻（1日平均35隻）。UKMTOの12/3〜11の週は161隻、12/10〜16の週は174隻（開戦前より約80%少ない）。JMICの脅威度は12/27時点でも最高（severe）",
+   "value_en": "US forces facilitated 105 Hormuz transits on 24-26 Dec (avg 35/day). UKMTO: 161 (3-11 Dec), 174 (10-16 Dec), ~80% below pre-conflict. JMIC threat level remains severe.",
+   "direction": "up",
+   "source_url": "https://gulfnews.com/world/mena/us-facilitated-105-vessel-transits-through-hormuz-between-december-24-and-26-report-1.500797725",
+   "source_label": "Gulf News（米軍の仲介分を伝えた二次）",
+   "note_ja": "一次資料は読めなかった（UKMTOの週報の原本・IMF PortWatchは検索で見つからず開いていない）。米軍が仲介した通航だけの数で、UKMTOの全通航の週の数とは区分が違い直接比べられない。12/16の値（174隻）は1週間、こちらは3日間。",
+   "note_en": "",
+   "page_url": "https://kaikei-media.github.io/o/t2-q1/"
   }
  ]
 }

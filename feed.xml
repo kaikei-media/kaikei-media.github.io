@@ -4,15 +4,36 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2026-12-31T10:39:24+09:00</updated>
+<updated>2027-01-01T10:52:40+09:00</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>ホルムズ・スエズ・パナマの通航隻数とトン数 — 2026-12-26</title>
+<link href="https://kaikei-media.github.io/o/t2-q1/"/>
+<id>https://kaikei-media.github.io/o/t2-q1/#2026-12-26@2027-01-01</id>
+<updated>2027-01-01T10:52:40+09:00</updated>
+<summary>米軍が12/24〜26に仲介したホルムズの通航は105隻（1日平均35隻）。UKMTOの12/3〜11の週は161隻、12/10〜16の週は174隻（開戦前より約80%少ない）。JMICの脅威度は12/27時点でも最高（severe）</summary>
+</entry>
 <entry>
 <title>FRBの保有残高 — 買っているか減らしているか — 2026-12-23</title>
 <link href="https://kaikei-media.github.io/o/t1-q5/"/>
 <id>https://kaikei-media.github.io/o/t1-q5/#2026-12-23@2026-12-31</id>
 <updated>2026-12-31T10:39:24+09:00</updated>
 <summary>FRBの米国債保有 4兆6,138億ドル(12/23水曜残高)。週平均は4兆6,103億ドルで前週比+73億ドル、前年同週比+3,924億ドル。証券保有の合計は水曜残高6兆4,832億ドル(週平均6兆4,811億ドル・前週比+63億ドル)</summary>
+</entry>
+<entry>
+<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-30</title>
+<link href="https://kaikei-media.github.io/o/t2-q16/"/>
+<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-30@2026-12-31</id>
+<updated>2026-12-31</updated>
+<summary>12/30に見出しに出た日本の漏洩と被害（見出し・二次）: 小学館への不正アクセスで最大228万人分の個人情報の漏洩の恐れ（西日本新聞me）・TOKIUM（請求書の電子化の会社）の請求書アップロードサイトで漏洩、9月の登録情報は推計約47万件（NOVAIST）・マツダが不正アクセスで取引先のメールアドレスなど約1万件の漏洩の恐れ（日経）。政府の資料の約6万件の続報（まとめサイト・出所が弱い）。</summary>
+</entry>
+<entry>
+<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-30</title>
+<link href="https://kaikei-media.github.io/o/t2-q17/"/>
+<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-30@2026-12-31</id>
+<updated>2026-12-31</updated>
+<summary>12/30〜31の見出し（二次）: 金融: アジアの銀行へのサイバー攻撃で約2,000万ドルの不正送金・顧客の待ち時間が延びうる・金融の拠点を直撃したAIを使った攻撃で銀行が補償を約束（Bloomberg）・欧州とアジアの銀行が手作業の確認を戻し守りを固める（The Independent）・英国の中央銀行の幹部が、攻撃が1年で倍増し家庭が5週間で約290億円相当の現金を余分に持ったとして現金の備えを呼びかけ（BigGo）。AIの会社: AnthropicがGoogleのAIの盗難の公表と同じ頃に失敗に終わった侵入の試みを受けた（Reuters）。欠陥: Linuxのカーネルの欠陥 ConfusedTCP（CVE-2026-157840）・端末ソフトRocket Terminal Emulatorの欠陥（CVE-2026-155261）が攻撃に使われている・iPhoneの攻撃コードが銀行や</summary>
 </entry>
 <entry>
 <title>MMF残高とリバースレポ残高 — 短期に逃げているか — 2026-12-29</title>
@@ -405,26 +426,5 @@
 <id>https://kaikei-media.github.io/o/t2-q16/#2026-12-16@2026-12-17</id>
 <updated>2026-12-17</updated>
 <summary>12/10〜16に見出しに出た日本の漏洩（見出し・二次）: ゴールドウイン最大744万件／パーク24（タイムズカー・679万件）に個人情報保護委員会が行政指導／NHK文化センター約121万人（会長が陳謝）／東急でんき＆ガス最大65万件（パスワードや口座情報も）／名古屋鉄道（名鉄ミューズポイント）最大約60万件・駅の券売機でのチャージを停止／韓国の美容医療アプリで日本の利用者約42万人／バローホールディングス 従業員と退職者のべ14万件（給与・年金番号も）／ジュピターショップチャンネル約5万件／藤田医科大学約2万件。 金融: りそな銀行の振込承認サービスに不正アクセス（マンション管理組合4千超・支払先3万件）／楽天証券が271万人に1人あたり約16ドル相当を払う（再掲）</summary>
-</entry>
-<entry>
-<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-16</title>
-<link href="https://kaikei-media.github.io/o/t2-q17/"/>
-<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-16@2026-12-17</id>
-<updated>2026-12-17</updated>
-<summary>12/12〜16の見出し（二次）: 悪用中の欠陥が続く: VMware vCenterのSSOの鍵を奪うゼロデイ（CVE-2026-123903・前週の修正VMSA-2026-0009では塞がらない）・Oracle24Shell（CVE-2026-127507・遠隔でコードを実行）・Siemens Mendix（Java4Shell・CVE-2026-114938）・Schneider Electric Modicon と蓄電池の仕組み（BESS・CVE-2026-127148）・F5 BIG-IP（CISAが12/12を修正の期限に）・Windows IIS・iOSのゼロデイ（hotd0g・研究者が報奨金を捨てて公開）。漏洩と攻撃: FBIの採用サイトで少なくとも10万人／スペインの決済大手Redsysにサイバー攻撃（銀行がカードの監視を強化）／韓国プルムウォンの通販で約57万人。金融:</summary>
-</entry>
-<entry>
-<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-15</title>
-<link href="https://kaikei-media.github.io/o/t2-q16/"/>
-<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-15@2026-12-16</id>
-<updated>2026-12-16</updated>
-<summary>12/10〜15に見出しに出た日本の漏洩（見出し・二次）: 楽天証券 約441万件＋外部サービス経由で最大156万件（資産情報の漏洩271万件に1人2,000円相当・9万7千人が集団訴訟へ）／ヨドバシ メールアドレス1,043万件／ピーチ最大944万件／タイムズカー約660万件（9月の件の再掲）／名鉄観光サービス最大約400万件（旅券番号も）／学研HD「Gakken ID」最大262万件／JFA公式アプリ250万件／西松屋アプリ最大約214万件／ブレイブソフト約198万件＝100万件超が9件。 金融: 全国銀行協会（全国銀行個人信用情報センターのなりすまし防止窓口）で12万人分・借入情報8千人分／金融庁「証券会社への不正アクセスが11月は前月比1.9倍」。ほか: 東京電力エナジーパートナー最大91万件超・ジャストシステム148万件・カクヤス129万件・カインズ約38万件・デンサン約35万件</summary>
-</entry>
-<entry>
-<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-15</title>
-<link href="https://kaikei-media.github.io/o/t2-q17/"/>
-<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-15@2026-12-16</id>
-<updated>2026-12-16</updated>
-<summary>12/10〜15の見出し（二次）: 悪用中の欠陥が続く: Microsoft IISの別のゼロデイ（CVE-2026-105519・緊急の修正）・Fortinet FortiManagerの認証回避・Palo Alto PAN-OSのSAML・F5（AIの防御製品を含む）・NetScalerのゼロデイと起動の段階に潜む不正なプログラム・Mitel MiCollab・iOSのサンドボックス脱出・Vite・WhatsApp。漏洩: シンガポールのチャンギ空港で170万人の旅券情報（クラウド環境）／韓国のLOTTE ON 714万人・カンナムオンニ172万人／Woolworths 1,400万件／香港で医療・金融など180万人／FBIの採用の仕組みで10万人超。金融の基盤: インドの銀行の決済の基盤にランサムウェアで大規模な決済障害（CloudSEK）／ニュージーランド準備銀行がサイトを一時停止</summary>
 </entry>
 </feed>
