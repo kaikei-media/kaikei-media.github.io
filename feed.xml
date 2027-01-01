@@ -4,15 +4,43 @@
 <link href="https://kaikei-media.github.io/"/>
 <link rel="self" href="https://kaikei-media.github.io/feed.xml"/>
 <id>https://kaikei-media.github.io/</id>
-<updated>2027-01-01T10:52:40+09:00</updated>
+<updated>2027-01-01T18:46:03+09:00</updated>
 <author><name>解経 / Kaikei</name></author>
 <rights>CC BY 4.0</rights>
+<entry>
+<title>米国の長期金利の内訳（実質利回り・市場の期待インフレ・期間の上乗せ）と、株の急落日に国債が買われたか — 2026-12-30</title>
+<link href="https://kaikei-media.github.io/o/t1-f10/"/>
+<id>https://kaikei-media.github.io/o/t1-f10/#2026-12-30@2027-01-01</id>
+<updated>2027-01-01T18:46:03+09:00</updated>
+<summary>名目10年 5.06%／実質10年 2.90%／市場の期待インフレ 2.16%（12/30）。12/24（5.04%／2.87%／2.17%）から名目+0.02ポイント、実質+0.03ポイント、期待インフレ−0.01ポイント。12/28〜30のS&amp;P500は1日の下げが−0.34%・−0.84%で、−3%以上の急落日は無く、国債が買われたかを見る場面は無かった</summary>
+</entry>
+<entry>
+<title>1タスクあたりの推論支出 — 同じ仕事を終えるのに、実際いくら払うか — 2027-01-01</title>
+<link href="https://kaikei-media.github.io/o/t3-d9/"/>
+<id>https://kaikei-media.github.io/o/t3-d9/#2027-01-01@2027-01-01</id>
+<updated>2027-01-01T16:40:00+09:00</updated>
+<summary>新しい同条件の測定は確かめられなかった（読めなかった）</summary>
+</entry>
 <entry>
 <title>ホルムズ・スエズ・パナマの通航隻数とトン数 — 2026-12-26</title>
 <link href="https://kaikei-media.github.io/o/t2-q1/"/>
 <id>https://kaikei-media.github.io/o/t2-q1/#2026-12-26@2027-01-01</id>
 <updated>2027-01-01T10:52:40+09:00</updated>
 <summary>米軍が12/24〜26に仲介したホルムズの通航は105隻（1日平均35隻）。UKMTOの12/3〜11の週は161隻、12/10〜16の週は174隻（開戦前より約80%少ない）。JMICの脅威度は12/27時点でも最高（severe）</summary>
+</entry>
+<entry>
+<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-31</title>
+<link href="https://kaikei-media.github.io/o/t2-q16/"/>
+<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-31@2027-01-01</id>
+<updated>2027-01-01</updated>
+<summary>12/31〜1/1に見出しに出た日本の漏洩と守り（見出し・二次）: 日鉄ソリューションズの採用情報の配信登録者の情報が漏洩の恐れ（NHK）・日本専門医機構で医師約20万人の個人情報が漏洩、パスワードを暗号化せずに保存し費用を理由に対策を先送り（Howl.Link）。守りの側: 三菱UFJとみずほが個人情報を「持たない」形へ変える（約8,000万口座・日経）。</summary>
+</entry>
+<entry>
+<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-31</title>
+<link href="https://kaikei-media.github.io/o/t2-q17/"/>
+<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-31@2027-01-01</id>
+<updated>2027-01-01</updated>
+<summary>12/31〜1/1の見出し（二次）: 漏洩: 米テキサス州の病院グループBaylor Scott &amp; Whiteで約800万人の個人情報（Dallas News）。暗号資産: 2026年の盗難は約100億ドル、ハッキングの損失は前年の3倍超で過去最高（CNBC）。AIの会社: AnthropicのAmodei CEOが今週のサイバー攻撃で被害を免れたと発言（Bloomberg）。欠陥: HaloPSAの窓口のAPIが、欠陥Halo2Shellの公表の数週間前からAIを使う攻撃者に悪用されていた（The Hacker News）・Apache mod_perlの欠陥（CVE-2026-154397）・数百万台のiPhoneが攻撃を受けうる（CBS）。当局と金融: NSA（米国家安全保障局）がAIを使う攻撃を理由に国家の仕組みの暗号の切り替えを急ぐよう求め、Hassett氏は危険は下がったと発</summary>
 </entry>
 <entry>
 <title>FRBの保有残高 — 買っているか減らしているか — 2026-12-23</title>
@@ -398,33 +426,5 @@
 <id>https://kaikei-media.github.io/o/t2-q16/#2026-12-20@2026-12-21</id>
 <updated>2026-12-21</updated>
 <summary>12/19〜21に見出しに出た日本の漏洩（見出し・二次）: ノジマ 1,848万件（会員情報・不正アクセス・共同）／トーハンの書籍通販 会員約300万人の可能性（NHK）／コナミ 最大224万件（日本のオンラインストアを停止）／PPIH（ドン・キホーテ）の電子マネーmajica 約75万件（カード番号・口座番号・旅券番号を含む・日経・ITmedia）／ファミリーマートのネットワークプリント 36万件／プレミアムバンダイ 最大4万人。金融＝大手銀行アプリで不正アクセスか・数百万円の不正送金（アゴラ）／銀行アプリ13行分が同じ提供元への不正アクセスで一斉に停止（12/18のSBI系の基盤の件の続き）。</summary>
-</entry>
-<entry>
-<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-20</title>
-<link href="https://kaikei-media.github.io/o/t2-q17/"/>
-<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-20@2026-12-21</id>
-<updated>2026-12-21</updated>
-<summary>12/19〜21の見出し（二次）: 悪用中の欠陥: ServiceNow（CVE-2026-138442）・VMware vCenterのSSOの乗っ取り（CVE-2026-123903）。金融: 中国製のAIの攻撃の道具が世界の銀行への攻撃を急増させる（Investing.com）／中央銀行の人も現金の備えを呼びかける（Fortune・カナダ政府の呼びかけの続き）。ほか: Deloitteの従業員約39万人の給与のデータ／韓国産業人力公団 8万人余り／1Passwordの流出の発端は偽の採用面接／米国の大手スーパーへの攻撃（CNN）／豪州のKmart・Aldiが攻撃を開示（Reuters）／AIの道具が攻撃に転用された件（WSJ独自）</summary>
-</entry>
-<entry>
-<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-18</title>
-<link href="https://kaikei-media.github.io/o/t2-q16/"/>
-<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-18@2026-12-19</id>
-<updated>2026-12-19</updated>
-<summary>12/17〜18に見出しに出た日本の漏洩（見出し・二次）: 金融＝SBI系の銀行アプリの基盤（SBIネオバンキングシステム）に不正アクセス、脆弱性の修正が間に合わなかった地方銀行（山口銀行・もみじ銀行・北九州銀行・南都銀行など計6行）で口座番号やトークンが漏えい／愛媛銀行・栃木銀行の委託先にも不正アクセス／楽天証券の流出の補填への不満（再掲）。ほか: コナミスタイル最大224万件／ピザハット約407万件（カード情報の一部）／ニッスイの通販 最大約96万件／ドスパラ 90万件超（Yotpo経由）／ファミリーマートの店頭印刷 36万件余／エン 約22万件（開発環境）／NTT西日本の大学の証明書 12万人分（191校が導入）／Japany 3万人／不動産証券化協会 約4,800名／銀のさら等の注文の再開。／ほか（点検25節の話題別の見出しから）: ドコモが情報流出の見舞金として1人千円／JR東日</summary>
-</entry>
-<entry>
-<title>世界のサイバー攻撃: 上場企業の生産・出荷を止めた事案と、政府・AI企業が攻撃者のAI利用を公式に認めた事案 — 2026-12-18</title>
-<link href="https://kaikei-media.github.io/o/t2-q17/"/>
-<id>https://kaikei-media.github.io/o/t2-q17/#2026-12-18@2026-12-19</id>
-<updated>2026-12-19</updated>
-<summary>12/17〜18の見出し（二次）: 悪用中の欠陥: Barracuda ESGのゼロデイ・FortiWebの管理者の裏口（CVE-2026-142383）・ONLYOFFICE（CVE-2026-142119）・Node.js 26のJSON.parse()の遠隔実行（CVE-2026-143945）・Cisco ASA/FTDのVPN・iOSのゼロデイ（Appleが5か月放置）・GoogleのAI（Gemini）が48時間で100件のゼロデイを発見。金融: 韓国でSC第一銀行（236人）・ウリィ銀行の外部システム（1万4千件）に不正アクセス、韓国金融委員会が12/22に緊急会議／ポーランドの金融監督当局が銀行に利益の10%以上をサイバー対策に充てるよう求める／豪NABの障害は攻撃ではないと発表／カナダが国民に非常時の現金の備えを呼びかけ／ほか（点検25節の話題別の見出しから）: 金融＝C</summary>
-</entry>
-<entry>
-<title>日本の情報漏洩の大型件数と、手口の速さ・経路（委託先経由か・侵入から公表までの日数） — 2026-12-16</title>
-<link href="https://kaikei-media.github.io/o/t2-q16/"/>
-<id>https://kaikei-media.github.io/o/t2-q16/#2026-12-16@2026-12-17</id>
-<updated>2026-12-17</updated>
-<summary>12/10〜16に見出しに出た日本の漏洩（見出し・二次）: ゴールドウイン最大744万件／パーク24（タイムズカー・679万件）に個人情報保護委員会が行政指導／NHK文化センター約121万人（会長が陳謝）／東急でんき＆ガス最大65万件（パスワードや口座情報も）／名古屋鉄道（名鉄ミューズポイント）最大約60万件・駅の券売機でのチャージを停止／韓国の美容医療アプリで日本の利用者約42万人／バローホールディングス 従業員と退職者のべ14万件（給与・年金番号も）／ジュピターショップチャンネル約5万件／藤田医科大学約2万件。 金融: りそな銀行の振込承認サービスに不正アクセス（マンション管理組合4千超・支払先3万件）／楽天証券が271万人に1人あたり約16ドル相当を払う（再掲）</summary>
 </entry>
 </feed>
